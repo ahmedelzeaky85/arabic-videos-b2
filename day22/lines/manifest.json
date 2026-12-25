@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "ar-b2-day22-s01",
+   "en": "السَّفَرُ الَّذِي يُغَيِّرُ الإِنْسَانَ لَيْسَ الَّذِي يَزُورُ فِيهِ أَكْثَرَ الأَمَاكِنِ، بَلِ الَّذِي يَجْلِسُ فِيهِ مَعَ النَّاسِ.",
+   "ar": "The travel that changes a person is not the trip that visits the most places but the one spent sitting with people. (الذي relative three times; ليس ... بل)",
+   "bytes": 64941
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "ar-b2-day22-s02",
+   "en": "مَنْ يُسَافِرُ وَهُوَ يَبْحَثُ عَنْ طَعَامِ بَيْتِهِ لَا يُسَافِرُ حَقًّا.",
+   "ar": "Whoever travels looking for his home cooking has not really travelled. (وهو = while he; حقًّا = truly)",
+   "bytes": 43629
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "ar-b2-day22-s03",
+   "en": "الغُرْبَةُ تُعَلِّمُ الإِنْسَانَ قِيمَةَ مَا كَانَ عِنْدَهُ، وَهَذَا مَا لَا يَعْرِفُهُ وَهُوَ فِي بَيْتِهِ.",
+   "ar": "Being away teaches a person the value of what he had, which he does not know while at home. (ما كان عنده = what he had; وهو في بيته)",
+   "bytes": 49965
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "ar-b2-day22-s04",
+   "en": "لَوْ لَمْ يَخْرُجِ النَّاسُ مِنْ بِلَادِهِمْ، لَظَنُّوا أَنَّ عَادَاتِهِمْ هِيَ الطَّبِيعَةُ نَفْسُهَا.",
+   "ar": "If people never left their countries, they would think their customs were nature itself. (لو لم + jussive, لَـ + past)",
+   "bytes": 49581
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "ar-b2-day22-s05",
+   "en": "السَّائِحُ الَّذِي يَصُورُ كُلَّ شَيْءٍ قَدْ يَعُودُ بِأَلْفِ صُورَةٍ وَلَا يَتَذَكَّرُ إِلَّا وَاحِدَةً.",
+   "ar": "The tourist who photographs everything may come back with a thousand pictures and remember only one. (قد + imperfect = may; إلا واحدة = only one)",
+   "bytes": 59565
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "ar-b2-day22-s06",
+   "en": "كُلَّمَا ابْتَعَدَ الإِنْسَانُ عَنْ بَيْتِهِ، رَأَى فِيهِ مَا لَمْ يَرَهُ وَهُوَ قَرِيبٌ مِنْهُ.",
+   "ar": "The further a person goes from home, the more he sees in it what he did not see while near. (كلّما; ما لم يره = what he did not see)",
+   "bytes": 47661
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "ar-b2-day22-s07",
+   "en": "مِنَ الأَدَبِ أَنْ تَتَعَلَّمَ كَلِمَاتٍ قَلِيلَةً مِنْ لُغَةِ البَلَدِ الَّذِي تَزُورُهُ، وَهَذَا يُغَيِّرُ مُعَامَلَةَ النَّاسِ لَكَ.",
+   "ar": "It is good manners to learn a few words of the language of the country you visit, and this changes how people treat you. (من الأدب أنْ; الذي relative)",
+   "bytes": 68205
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "ar-b2-day22-s08",
+   "en": "إِنْ سَافَرْتَ وَلَمْ تَتَكَلَّمْ مَعَ أَحَدٍ، فَقَدْ سَافَرَ جِسْمُكَ وَلَمْ يُسَافِرْ عَقْلُكَ.",
+   "ar": "If you travelled and spoke to no one, your body travelled and your mind did not. (إنْ + past; قد + past = has indeed)",
+   "bytes": 49389
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "ar-b2-day22-s09",
+   "en": "السَّفَرُ الرَّخِيصُ لَيْسَ دَائِمًا أَرْخَصَ، فَالتَّعَبُ وَالوَقْتُ ثَمَنٌ لَا يُكْتَبُ فِي الفَاتُورَةِ.",
+   "ar": "Cheap travel is not always cheaper, for fatigue and time are a price not written on the invoice. (أفعل التفضيل twice; لا يُكتب passive)",
+   "bytes": 54189
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "ar-b2-day22-s10",
+   "en": "العَوْدَةُ مِنَ السَّفَرِ جُزْءٌ مِنْهُ، وَمَنْ لَا يَعُودُ لَا يَعْرِفُ مَا تَغَيَّرَ فِيهِ.",
+   "ar": "The return is part of the journey, and whoever does not return does not know what changed in him. (منه = of it; ما تغيّر فيه)",
+   "bytes": 50541
+  }
+ ]
+}

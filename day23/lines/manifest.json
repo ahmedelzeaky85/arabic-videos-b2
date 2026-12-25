@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ar-b2-day23-s01",
+   "en": "الطُّمُوحُ الَّذِي لَا يَنْتَهِي يُشْبِهُ الجَرْيَ عَلَى سَيْرٍ مُتَحَرِّكٍ.",
+   "ar": "Ambition that never ends is like running on a moving walkway. (الذي relative; يشبه = resembles)",
+   "bytes": 41709
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ar-b2-day23-s02",
+   "en": "الرِّضَا لَيْسَ تَوَقُّفًا، وَإِنَّمَا أَنْ تَعْرِفَ أَيْنَ أَنْتَ وَأَنْتَ تَسِيرُ.",
+   "ar": "Contentment is not stopping but knowing where you are while you walk. (ليس ... وإنّما; وأنت تسير = while you walk)",
+   "bytes": 56685
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ar-b2-day23-s03",
+   "en": "كَثِيرٌ مِنَ النَّاسِ يَظُنُّونَ أَنَّ الرِّضَا يَأْتِي بَعْدَ النَّجَاحِ، وَالحَقِيقَةُ أَنَّ بَعْضَهُ يَأْتِي قَبْلَهُ وَإِلَّا لَمْ يَصِلْ أَحَدٌ.",
+   "ar": "Many think contentment comes after success, when in truth some of it comes before; otherwise no one would arrive. (أنّ + clause; وإلّا = otherwise)",
+   "bytes": 79149
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ar-b2-day23-s04",
+   "en": "مَنْ يَقِيسُ نَفْسَهُ بِغَيْرِهِ لَا يَعْرِفُ قُدْرَتَهُ، وَإِنَّمَا يَعْرِفُ مَوْقِعَهُ فِي صَفٍّ لَا يَخْتَارُهُ.",
+   "ar": "Whoever measures himself against others does not learn his capacity but his place in a queue he did not choose. (قيس بـ = measure against; لا يختاره)",
+   "bytes": 63021
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ar-b2-day23-s05",
+   "en": "لَوْ كَانَ الطُّمُوحُ وَحْدَهُ يَكْفِي، لَكَانَ أَكْثَرُ النَّاسِ سُعَدَاءَ.",
+   "ar": "If ambition alone were enough, most people would be happy. (لو + past, لَـ + past)",
+   "bytes": 40941
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ar-b2-day23-s06",
+   "en": "الفَرْقُ بَيْنَ الطُّمُوحِ وَالطَّمَعِ أَنَّ الأَوَّلَ يَعْرِفُ لِمَاذَا، وَالثَّانِيَ يَعْرِفُ كَمْ فَقَطْ.",
+   "ar": "The difference between ambition and greed is that the first knows why and the second only knows how much. (أنّ + two clauses; فقط restricts)",
+   "bytes": 57261
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ar-b2-day23-s07",
+   "en": "مِنَ الحِكْمَةِ أَنْ تُرَاجِعَ مَا تُرِيدُهُ كُلَّ خَمْسِ سَنَوَاتٍ، فَإِنَّ بَعْضَ مَا أَرَدْتَهُ وَأَنْتَ ابْنُ عِشْرِينَ لَا يَصْلُحُ لَكَ وَأَنْتَ ابْنُ ثَلَاثِينَ.",
+   "ar": "It is wise to review what you want every five years, for some of what you wanted at twenty does not suit you at thirty. (من الحكمة أنْ; وأنت ابن عشرين = when you were twenty)",
+   "bytes": 85101
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ar-b2-day23-s08",
+   "en": "إِنْ لَمْ تَكُنْ رَاضِيًا عَنْ يَوْمِكَ، فَاسْأَلْ نَفْسَكَ: مَنْ وَضَعَ خُطَّةَ هَذَا اليَوْمِ؟",
+   "ar": "If you are not content with your day, ask yourself: who made the plan for this day? (إنْ لم + jussive; راضٍ عن = content with)",
+   "bytes": 53421
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ar-b2-day23-s09",
+   "en": "النَّجَاحُ الَّذِي يَأْتِي بِلَا رَاحَةٍ لَيْسَ نَجَاحًا، وَإِنَّمَا حِسَابٌ يُدْفَعُ لَاحِقًا.",
+   "ar": "Success that comes without rest is not success but a bill paid later. (الذي relative; ليس ... وإنّما)",
+   "bytes": 59181
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ar-b2-day23-s10",
+   "en": "الرِّضَا لَيْسَ أَنْ تَقْبَلَ كُلَّ شَيْءٍ، وَإِنَّمَا أَنْ تَقْبَلَ مَا لَا تَسْتَطِيعُ تَغْيِيرَهُ وَتُغَيِّرَ مَا تَسْتَطِيعُ.",
+   "ar": "Contentment is not accepting everything but accepting what you cannot change and changing what you can. (ما لا تستطيع = what you cannot; the second ما is its counterpart)",
+   "bytes": 62061
+  }
+ ]
+}
