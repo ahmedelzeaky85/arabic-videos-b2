@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "ar-b2-day16-s01",
+   "en": "القَانُونُ لَا يَحْمِي أَحَدًا بِمُجَرَّدِ أَنَّهُ مَكْتُوبٌ، بَلْ بِمُجَرَّدِ أَنَّهُ يُطَبَّقُ عَلَى الجَمِيعِ.",
+   "ar": "The law protects no one merely because it is written, only because it is applied to everyone. (بمجرد أنّ = merely because; passive يُطبَّق)",
+   "bytes": 58605
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "ar-b2-day16-s02",
+   "en": "مَنْ يَعْرِفُ حُقُوقَهُ يَحْتَاجُ إِلَى مَنْ يُسَاعِدُهُ عَلَى اسْتِعْمَالِهَا، وَهَذَا مَا يَغِيبُ عَنْ كَثِيرِينَ.",
+   "ar": "Someone who knows his rights still needs someone to help him use them, and that is what many miss. (من + verb twice; استخدامها = using them)",
+   "bytes": 64749
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "ar-b2-day16-s03",
+   "en": "العَدَالَةُ البَطِيئَةُ تُشْبِهُ عَدَمَ العَدَالَةِ فِي نَتِيجَتِهَا، وَإِنِ اخْتَلَفَتْ فِي نِيَّتِهَا.",
+   "ar": "Slow justice resembles injustice in its outcome, even if it differs in its intention. (وإنْ = even if + jussive; في نتيجتها)",
+   "bytes": 56301
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "ar-b2-day16-s04",
+   "en": "لَوْ كَانَ القَاضِي يَحْتَاجُ إِلَى مَالٍ لِيَحْكُمَ بِالعَدْلِ، لَمَا كَانَ هُنَاكَ عَدْلٌ.",
+   "ar": "If a judge needed money in order to rule justly, there would be no justice. (لو ... لما; لِـ + verb of purpose)",
+   "bytes": 40749
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "ar-b2-day16-s05",
+   "en": "كُلَّمَا كَثُرَتِ القَوَانِينُ، قَلَّ مَنْ يَعْرِفُهَا، وَزَادَ مَنْ يَسْتَغِلُّ جَهْلَ الآخَرِينَ بِهَا.",
+   "ar": "The more laws there are, the fewer know them, and the more there are who exploit others' ignorance of them. (كلّما; من + verb = those who)",
+   "bytes": 53421
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "ar-b2-day16-s06",
+   "en": "العُقُوبَةُ الَّتِي لَا تُصْلِحُ شَيْئًا لَيْسَتْ عَدْلًا، وَإِنَّمَا انْتِقَامًا فِي ثَوْبٍ رَسْمِيٍّ.",
+   "ar": "A punishment that repairs nothing is not justice but revenge in an official robe. (التي relative; ليست ... وإنّما)",
+   "bytes": 65709
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "ar-b2-day16-s07",
+   "en": "الشَّاهِدُ الَّذِي يَخَافُ لَا يَقُولُ الحَقِيقَةَ، وَالقَانُونُ الَّذِي لَا يَحْمِيهِ لَا يَسْتَحِقُّ اسْمَهُ.",
+   "ar": "The witness who is afraid does not tell the truth, and a law that does not protect him does not deserve its name. (الذي relative; يستحقّ = deserve)",
+   "bytes": 56301
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "ar-b2-day16-s08",
+   "en": "إِنْ أَرَدْنَا عَدَالَةً حَقِيقِيَّةً، فَعَلَيْنَا أَنْ نُعَلِّمَهَا فِي المَدْرَسَةِ قَبْلَ أَنْ نُطَالِبَ بِهَا فِي المَحْكَمَةِ.",
+   "ar": "If we want real justice, we must teach it in school before demanding it in court. (إنْ + past; طالب بـ = demand)",
+   "bytes": 58029
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "ar-b2-day16-s09",
+   "en": "الفَقِيرُ الَّذِي لَا يَسْتَطِيعُ تَوْكِيلَ مُحَامٍ يُحَاكَمُ مَرَّتَيْنِ: مَرَّةً بِالتُّهْمَةِ وَمَرَّةً بِفَقْرِهِ.",
+   "ar": "The poor man who cannot appoint a lawyer is tried twice: once for the charge and once for his poverty. ( passive يحاكم; مرّة بـ = once for)",
+   "bytes": 62829
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "ar-b2-day16-s10",
+   "en": "العَدَالَةُ لَيْسَتْ كَرَمًا مِنَ القَوِيِّ، وَإِنَّمَا حَقٌّ لِلضَّعِيفِ.",
+   "ar": "Justice is not a favour from the strong but a right of the weak. (ليست ... وإنّما)",
+   "bytes": 49389
+  }
+ ]
+}

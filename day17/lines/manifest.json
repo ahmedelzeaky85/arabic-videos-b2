@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 17,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "ar-b2-day17-s01",
+   "en": "يَشْتَكِي النَّاسُ مِنْ قِلَّةِ الوَقْتِ وَهُمْ يَقْضُونَ سَاعَاتٍ فِيمَا لَمْ يَخْتَارُوهُ.",
+   "ar": "People complain of too little time while spending hours on what they did not choose. (وهم = while they; ما لم يختاروه = what they did not choose)",
+   "bytes": 48621
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "ar-b2-day17-s02",
+   "en": "لَيْسَ المَشْغُولُ مَنْ لَا وَقْتَ لَدَيْهِ، بَلْ مَنْ لَا يَعْرِفُ لِمَاذَا يَشْغَلُ وَقْتَهُ.",
+   "ar": "The busy person is not the one with no time but the one who does not know what he is filling his time with. (ليس ... بل; لماذا = why)",
+   "bytes": 47661
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "ar-b2-day17-s03",
+   "en": "كُلَّمَا كَثُرَتِ الخِيَارَاتُ، صَعُبَ الِاخْتِيَارُ، وَهَذَا مَا لَا يَقُولُهُ أَحَدٌ لِمَنْ يَشْتَرِي.",
+   "ar": "The more choices there are, the harder choosing becomes, and nobody tells the buyer that. (كلّما; لمن = to the one who)",
+   "bytes": 55149
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "ar-b2-day17-s04",
+   "en": "مَنْ يَقُولُ نَعَمْ لِكُلِّ شَيْءٍ يَقُولُ لَا لِأَهَمِّ شَيْءٍ دُونَ أَنْ يَشْعُرَ.",
+   "ar": "Whoever says yes to everything says no to the most important thing without noticing. (بلا أنْ يشعر = without feeling)",
+   "bytes": 47661
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "ar-b2-day17-s05",
+   "en": "لَوْ كَتَبَ الإِنْسَانُ مَا فَعَلَهُ فِي أُسْبُوعٍ، لَتَغَيَّرَتْ خُطَّتُهُ لِلْأُسْبُوعِ القَادِمِ.",
+   "ar": "If a person wrote down what he actually did in a week, his plan for the next week would change. (لو + past, لَـ + past; ما فعله = what he did)",
+   "bytes": 52845
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "ar-b2-day17-s06",
+   "en": "الاجْتِمَاعُ الَّذِي لَا يَنْتَهِي بِقَرَارٍ لَيْسَ اجْتِمَاعًا، وَإِنَّمَا وَقْتٌ دُفِعَ ثَمَنُهُ مِنْ أَعْمَارِ الحَاضِرِينَ.",
+   "ar": "A meeting that ends without a decision is not a meeting but time paid for out of the lives of those present. (ينتهي بـ = end with; passive دُفع)",
+   "bytes": 76461
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "ar-b2-day17-s07",
+   "en": "إِنْ لَمْ تَكُنْ لَدَيْكَ أَوْلَوِيَّاتٌ، فَإِنَّ الآخَرِينَ سَيَضَعُونَهَا لَكَ.",
+   "ar": "If you have no priorities, others will set them for you. (إنْ لم + jussive; لدى = have)",
+   "bytes": 39021
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "ar-b2-day17-s08",
+   "en": "الرَّاحَةُ لَيْسَتْ ضِدَّ الإِنْتَاجِ، بَلْ شَرْطٌ مِنْ شُرُوطِهِ.",
+   "ar": "Rest is not the opposite of productivity but one of its conditions. (ليست ضدّ; شرط من شروط = one of the conditions of)",
+   "bytes": 38061
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "ar-b2-day17-s09",
+   "en": "مِنَ الأَفْضَلِ أَنْ تُنْجِزَ ثَلَاثَةَ أَشْيَاءَ كَامِلَةً مِنْ أَنْ تَبْدَأَ عَشَرَةً وَلَا تُنْهِيَ وَاحِدًا.",
+   "ar": "It is better to finish three things than to start ten and finish none. (من الأفضل أنْ; ولا + imperfect = and not)",
+   "bytes": 55341
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "ar-b2-day17-s10",
+   "en": "الوَقْتُ هُوَ الشَّيْءُ الوَحِيدُ الَّذِي لَا يُمْكِنُ أَنْ يُشْتَرَى، وَكُلُّ مَا نَشْتَرِيهِ بِهِ.",
+   "ar": "Time is the only thing that cannot be bought, and everything we buy with it. (الذي relative; ما نشتريه = what we buy)",
+   "bytes": 52845
+  }
+ ]
+}
