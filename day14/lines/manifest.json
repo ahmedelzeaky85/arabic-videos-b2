@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 14,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "ar-b2-day14-s01",
+   "en": "صَارَتِ السِّيَاحَةُ دَخْلًا رَئِيسِيًّا لِدُوَلٍ لَمْ يَكُنْ لَدَيْهَا غَيْرُ الأَثَارِ وَالشَّمْسِ.",
+   "ar": "Tourism became a main income for countries that had nothing but ruins and sun. (صار + predicate; لم يكن لديها غير = had nothing but)",
+   "bytes": 54765
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "ar-b2-day14-s02",
+   "en": "السَّائِحُ الَّذِي يَأْتِي فِي رِحْلَةٍ مُنَظَّمَةٍ يُنْفِقُ أَقَلَّ مِمَّا يُنْفِقُهُ الَّذِي يَتَجَوَّلُ وَحْدَهُ، لَكِنَّهُ يَأْتِي بِأَعْدَادٍ أَكْبَرَ.",
+   "ar": "The tourist on an organised trip spends less than the one who wanders alone, but he comes in larger numbers. (أقل مما; الذي alone = the one who)",
+   "bytes": 73005
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "ar-b2-day14-s03",
+   "en": "كُلَّمَا زَادَ عَدَدُ السُّيَّاحِ، زَادَ الضَّغْطُ عَلَى المَاءِ وَالكَهْرَبَاءِ وَالطُّرُقِ.",
+   "ar": "The more tourists there are, the greater the pressure on water, power and roads. (كلّما pairs the clauses)",
+   "bytes": 52269
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "ar-b2-day14-s04",
+   "en": "المَدِينَةُ الَّتِي تُحَوِّلُ بَيْتَهَا القَدِيمَ إِلَى فُنْدُقٍ تَكْسِبُ مَالًا وَتَخْسَرُ جِيرَانًا.",
+   "ar": "A city that turns its old house into a hotel gains money and loses neighbours. (التي relative; تحوّل ... إلى = turn into)",
+   "bytes": 52845
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "ar-b2-day14-s05",
+   "en": "لَوْ كَانَ دَخْلُ السِّيَاحَةِ يَبْقَى فِي المَحَلِّ، لَتَغَيَّرَتْ حَيَاةُ القُرَى الَّتِي تَحْمِلُ اسْمَهَا.",
+   "ar": "If tourism income stayed local, life in the villages that carry its name would change. (لو + imperfect, لَـ + past)",
+   "bytes": 50541
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "ar-b2-day14-s06",
+   "en": "بَعْضُ الدُّوَلِ تُنْفِقُ عَلَى الإِعْلَانِ أَكْثَرَ مِمَّا تُنْفِقُ عَلَى تَدْرِيبِ مَنْ يَسْتَقْبِلُ السَّائِحَ.",
+   "ar": "Some countries spend on advertising more than they spend on training those who receive the tourist. (أكثر مما; من + verb)",
+   "bytes": 46509
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "ar-b2-day14-s07",
+   "en": "السَّفَرُ يُعَلِّمُ الإِنْسَانَ أَنَّ طَرِيقَتَهُ فِي الحَيَاةِ لَيْسَتِ الطَّرِيقَةَ الوَحِيدَةَ.",
+   "ar": "Travel teaches a person that his way of life is not the only way. (أنّ + clause; ليست + predicate)",
+   "bytes": 56301
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "ar-b2-day14-s08",
+   "en": "إِنْ أَرَدْنَا سِيَاحَةً تَبْقَى، فَعَلَيْنَا أَنْ نَحْمِيَ مَا جَاءَ النَّاسُ لِرُؤْيَتِهِ.",
+   "ar": "If we want tourism that lasts, we must protect what people came to see. (إنْ + past; لِـ + verbal noun)",
+   "bytes": 45549
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "ar-b2-day14-s09",
+   "en": "مِنَ الغَرِيبِ أَنْ نُطَالِبَ السَّائِحَ بِاحْتِرَامِ العَادَاتِ وَنَحْنُ لَا نَحْتَرِمُ مَا نَبِيعُهُ لَهُ.",
+   "ar": "It is strange to demand that the tourist respect the customs while we do not respect what we sell him. (من الغريب أنْ; ونحن = while we)",
+   "bytes": 53805
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "ar-b2-day14-s10",
+   "en": "السِّيَاحَةُ لَيْسَتْ رَقَمًا فِي المِيزَانِيَّةِ، وَإِنَّمَا عِلَاقَةٌ بَيْنَ ضَيْفٍ وَمُضِيفٍ.",
+   "ar": "Tourism is not a number in the budget but a relationship between guest and host. (ليست ... وإنّما)",
+   "bytes": 48621
+  }
+ ]
+}

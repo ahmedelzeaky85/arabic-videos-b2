@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "ar-b2-day15-s01",
+   "en": "لَمْ يَكُنْ أَحَدٌ يَتَوَقَّعُ أَنْ تَكُونَ المُشْكِلَةُ فِي كَثْرَةِ مَا نَقْرَأُ لَا فِي قِلَّتِهِ.",
+   "ar": "Nobody expected the problem to be how much we read rather than how little. (أنْ تكون + predicate; ما نقرأ = what we read)",
+   "bytes": 52845
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "ar-b2-day15-s02",
+   "en": "القِرَاءَةُ الطَّوِيلَةُ تُعَلِّمُ الصَّبْرَ، وَالصَّبْرُ أَصْعَبُ مَا تَطْلُبُهُ الشَّاشَةُ مِنْ صَاحِبِهَا.",
+   "ar": "Long reading teaches patience, and patience is the hardest thing the screen asks of its owner. (أصعب ما = the hardest thing that)",
+   "bytes": 57645
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "ar-b2-day15-s03",
+   "en": "مَنْ يَقْرَأُ عَشْرَ مَقَالَاتٍ فِي يَوْمٍ قَدْ يَكُونُ أَقَلَّ فَهْمًا مِمَّنْ قَرَأَ مَقَالًا وَاحِدًا بِتَمَهُّلٍ.",
+   "ar": "Someone who reads ten articles a day may understand less than one who read a single article slowly. (قد يكون = may be; أقلّ فهمًا = less in understanding)",
+   "bytes": 70701
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "ar-b2-day15-s04",
+   "en": "الكِتَابُ يَفْرِضُ عَلَيْكَ وَقْتَهُ، وَالشَّاشَةُ تَتْرُكُ لَكَ أَنْ تَتَوَقَّفَ فِي أَيِّ لَحْظَةٍ، وَهَذَا هُوَ الخَطَرُ.",
+   "ar": "The book imposes its own time on you; the screen lets you stop at any moment, and that is the danger. (يفرض على = imposes on; أيّ لحظة = any moment)",
+   "bytes": 65709
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "ar-b2-day15-s05",
+   "en": "لَيْسَ المَطْلُوبُ أَنْ نَتْرُكَ الشَّاشَاتِ، وَإِنَّمَا أَنْ نَتْرُكَ لَهَا مَا تَصْلُحُ لَهُ.",
+   "ar": "What is required is not that we abandon screens but that we leave them what they are good for. (ما تصلح له = what it suits)",
+   "bytes": 43245
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "ar-b2-day15-s06",
+   "en": "لَوْ قَرَأَ النَّاسُ مَا يُشَارِكُونَهُ قَبْلَ أَنْ يُشَارِكُوهُ، لَتَغَيَّرَ نِصْفُ مَا نَرَاهُ.",
+   "ar": "If people read what they share before sharing it, half of what we see would change. (لو + past twice; ما يشاركونه = what they share)",
+   "bytes": 49005
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "ar-b2-day15-s07",
+   "en": "الأُمُّ الَّتِي تَقْرَأُ أَمَامَ ابْنِهَا تُعَلِّمُهُ أَكْثَرَ مِنَ الَّتِي تَأْمُرُهُ بِالقِرَاءَةِ.",
+   "ar": "A mother who reads in front of her son teaches him more than one who orders him to read. (التي relative twice; أمر بـ = order)",
+   "bytes": 49005
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "ar-b2-day15-s08",
+   "en": "إِذَا كَانَ مَا نَقْرَأُهُ يُشْبِهُ مَا نُفَكِّرُ فِيهِ دَائِمًا، فَإِنَّنَا لَا نَقْرَأُ بَلْ نُؤَكِّدُ.",
+   "ar": "If what we read always resembles what we already think, we are not reading but confirming. (إذا + past; لا ... بل)",
+   "bytes": 50925
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "ar-b2-day15-s09",
+   "en": "المَكْتَبَةُ العَامَّةُ مِنْ أَعْدَلِ المُؤَسَّسَاتِ، لِأَنَّهَا تَمْنَحُ الغَنِيَّ وَالفَقِيرَ الصَّفْحَةَ نَفْسَهَا.",
+   "ar": "The public library is among the fairest institutions, because it gives rich and poor the same page. (من أعدل = among the fairest; تمنح + two objects)",
+   "bytes": 62829
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "ar-b2-day15-s10",
+   "en": "القِرَاءَةُ لَيْسَتْ عَادَةً قَدِيمَةً، وَإِنَّمَا مَهَارَةٌ يَحْتَاجُهَا مَنْ يُرِيدُ أَنْ يَفْكِرَ بِنَفْسِهِ.",
+   "ar": "Reading is not an old habit but a skill needed by anyone who wants to think for himself. (ليست ... وإنّما; بنفسه = for himself)",
+   "bytes": 58989
+  }
+ ]
+}
