@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ar-b2-day09-s01",
+   "en": "الفَنُّ لُغَةٌ تَقُولُ مَا لَا تَسْتَطِيعُ اللُّغَةُ أَنْ تَقُولَهُ فِي وَقْتٍ مُحَدَّدٍ.",
+   "ar": "Art is a language that says what language itself cannot say at a given moment. (ما لا تستطيع = what it cannot; the second اللغة is the ordinary tongue)",
+   "bytes": 49389
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ar-b2-day09-s02",
+   "en": "لَمْ يَكُنْ كُلُّ فَنٍّ جَمِيلًا فِي عَيْنِ أَهْلِ زَمَانِهِ، وَكَثِيرٌ مِنْهُ صَارَ جَمِيلًا بَعْدَ مَوْتِ صَاحِبِهِ.",
+   "ar": "Not all art was beautiful in the eyes of its own time, and much of it became beautiful after its maker died. (في عين = in the eye of; صار = became)",
+   "bytes": 57645
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ar-b2-day09-s03",
+   "en": "مَنْ يَرْسُمُ لَا يَحْتَاجُ إِلَى إِذْنٍ، وَإِنَّمَا يَحْتَاجُ إِلَى وَقْتٍ وَوَرَقٍ وَقَلِيلٍ مِنَ الجُرْأَةِ.",
+   "ar": "Whoever draws needs no permission; he needs time, paper and a little courage. (لا يحتاج إلى = needs no; وإنّما replaces the first need)",
+   "bytes": 63789
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ar-b2-day09-s04",
+   "en": "بَعْضُ النَّاسِ يَخَافُ مِنَ الفَنِّ لِأَنَّهُ يَقُولُ الحَقِيقَةَ بِلَا مُقَدِّمَاتٍ.",
+   "ar": "Some people fear art because it states the truth without preliminaries. (خاف من = fear; بلا + genitive)",
+   "bytes": 48621
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ar-b2-day09-s05",
+   "en": "لَوْ كَانَ الفَنُّ رَفَاهِيَةً، لَمَا أَنْفَقَتْ عَلَيْهِ الدُّوَلُ مَا تُنْفِقُ وَلَمَا مَنَعَتْهُ.",
+   "ar": "If art were a luxury, states would not spend on it what they do, nor would they ban it. (لو ... لما = if it were, then not; ما تُنفق = what they spend)",
+   "bytes": 53229
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ar-b2-day09-s06",
+   "en": "الطِّفْلُ الَّذِي يَرْسُمُ قَبْلَ أَنْ يَتَعَلَّمَ الكِتَابَةَ يَقُولُ لَنَا إِنَّ التَّعْبِيرَ أَقْدَمُ مِنَ القَوَاعِدِ.",
+   "ar": "The child who draws before learning to write tells us that expression is older than rules. (قبل أنْ + verb; أقدم من)",
+   "bytes": 55341
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ar-b2-day09-s07",
+   "en": "المُوسِيقَى تُنَظِّمُ الوَقْتَ، وَالرَّسْمُ يُنَظِّمُ المَكَانَ، وَالشِّعْرُ يُنَظِّمُ مَا لَا مَكَانَ لَهُ وَلَا وَقْتَ.",
+   "ar": "Music orders time, drawing orders space, and poetry orders what has neither place nor time. (ما لا مكان له = what has no place)",
+   "bytes": 73005
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ar-b2-day09-s08",
+   "en": "لَيْسَ المَطْلُوبُ أَنْ يَفْهَمَ النَّاسُ كُلَّ عَمَلٍ فَنِّيٍّ، وَإِنَّمَا أَنْ يَشْعُرُوا أَنَّهُ يَقُولُ شَيْئًا.",
+   "ar": "What is required is not that people understand every work of art but that they feel it is saying something. (أنْ + clause twice, the second after وإنّما)",
+   "bytes": 58029
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ar-b2-day09-s09",
+   "en": "الفَنَّانُ الَّذِي يُرْضِي الجَمِيعَ فِي اللَّحْظَةِ نَفْسِهَا لَا يَبْقَى طَوِيلًا.",
+   "ar": "The artist who pleases everyone at the same moment does not last long. (أرضى = to please; لا يبقى = does not remain)",
+   "bytes": 44205
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ar-b2-day09-s10",
+   "en": "الأُمَّةُ الَّتِي تَحْفَظُ فَنَّهَا تَحْفَظُ طَرِيقَةَ تَفْكِيرِهَا، لَا صُوَرَهَا فَقَطْ.",
+   "ar": "A nation that keeps its art keeps its way of thinking, not only its images. (التي relative; لا ... فقط = not only)",
+   "bytes": 50349
+  }
+ ]
+}

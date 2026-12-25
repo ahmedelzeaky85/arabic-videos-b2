@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "ar-b2-day11-s01",
+   "en": "مَا زَالَ العَالَمُ يَحْرِقُ الفَحْمَ وَالنِّفْطَ لِأَنَّهُ أَرْخَصُ فِي الحِسَابِ القَصِيرِ، وَأَغْلَى فِي الحِسَابِ الطَّوِيلِ.",
+   "ar": "The world still burns coal and oil because it is cheaper in the short reckoning and dearer in the long one. (ما زال + imperfect = still; أفعل التفضيل with في)",
+   "bytes": 69549
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "ar-b2-day11-s02",
+   "en": "الشَّمْسُ تُرْسِلُ فِي سَاعَةٍ وَاحِدَةٍ مِنَ الطَّاقَةِ أَكْثَرَ مِمَّا يَسْتَهْلِكُهُ العَالَمُ فِي سَنَةٍ.",
+   "ar": "The sun sends in a single hour more energy than the world consumes in a year. (أكثر مما compares quantities; ما + imperfect)",
+   "bytes": 55341
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "ar-b2-day11-s03",
+   "en": "المُشْكِلَةُ لَيْسَتْ فِي كَمِّيَّةِ الطَّاقَةِ، بَلْ فِي طَرِيقَةِ تَخْزِينِهَا وَنَقْلِهَا.",
+   "ar": "The problem is not the quantity of energy but the way it is stored and moved. (ليس في ... بل في; pronoun ـها refers to الطاقة)",
+   "bytes": 44781
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "ar-b2-day11-s04",
+   "en": "كُلَّمَا ارْتَفَعَتْ حَرَارَةُ الأَرْضِ، زَادَتِ الفَيَضَانَاتُ وَقَلَّ المَطَرُ فِي أَمَاكِنَ أُخْرَى.",
+   "ar": "The higher the earth's temperature, the more the floods and the less the rain elsewhere. (كلّما pairs the clauses; أماكن أخرى in the accusative)",
+   "bytes": 49389
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "ar-b2-day11-s05",
+   "en": "مَنْ يَقُولُ إِنَّ حِمَايَةَ البِيئَةِ تُبْطِئُ الاقْتِصَادَ لَمْ يَنْظُرْ إِلَى تَكْلِيفَةِ الكَوَارِثِ.",
+   "ar": "Whoever says protecting the environment slows the economy has not looked at the cost of disasters. (مَنْ + verb; لم ينظر = has not looked)",
+   "bytes": 52845
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "ar-b2-day11-s06",
+   "en": "لَوْ كَانَ سِعْرُ الكَرْبُونِ حَقِيقِيًّا، لَتَغَيَّرَتْ قَرَارَاتُ كَثِيرٍ مِنَ الشَّرِكَاتِ فِي يَوْمٍ.",
+   "ar": "If the price of carbon were real, the decisions of many companies would change in a day. (لو + past, لَـ + past)",
+   "bytes": 53229
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "ar-b2-day11-s07",
+   "en": "الدَّوْلَةُ الفَقِيرَةُ تُطَالَبُ بِحِمَايَةِ البِيئَةِ، وَهِيَ لَمْ تَكُنْ سَبَبًا فِي تَلْوِيثِهَا.",
+   "ar": "The poor country is asked to protect the environment, though it was not a cause of polluting it. (وهي = while it; سبب في = a cause of)",
+   "bytes": 54189
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "ar-b2-day11-s08",
+   "en": "الأُمَمُ الَّتِي بَنَتْ ثَرْوَتَهَا عَلَى الفَحْمِ لَا تَسْتَطِيعُ أَنْ تُطَالِبَ غَيْرَهَا بِالتَّوَقُّفِ عَنْهُ.",
+   "ar": "Nations that built their wealth on coal cannot demand that others stop using it. (التي relative; طالب بـ = demand; التوقف عن = stopping)",
+   "bytes": 50349
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "ar-b2-day11-s09",
+   "en": "إِنْ أَرَدْنَا نَقْلًا نَظِيفًا، فَعَلَيْنَا أَنْ نَبْنِيَ الشَّوَاحِنَ قَبْلَ أَنْ نَبِيعَ السَّيَّارَاتِ.",
+   "ar": "If we want clean transport, we must build the chargers before we sell the cars. (إنْ + past; قبل أنْ + verb)",
+   "bytes": 47085
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "ar-b2-day11-s10",
+   "en": "البِيئَةُ لَيْسَتْ قَضِيَّةَ جَمَاعَةٍ صَغِيرَةٍ، وَإِنَّمَا حِسَابٌ يُدْفَعُ بَعْدَ سَنَوَاتٍ.",
+   "ar": "The environment is not a small group's cause but a bill paid years later. (ليست + predicate; حساب يدفع = a bill that is paid)",
+   "bytes": 54381
+  }
+ ]
+}

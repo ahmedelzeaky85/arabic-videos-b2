@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 10,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "ar-b2-day10-s01",
+   "en": "يَتَعَلَّمُ كَثِيرٌ مِنَ النَّاسِ لُغَةً ثَانِيَةً لِلْعَمَلِ، ثُمَّ يَكْتَشِفُونَ أَنَّهُمْ يَحْلُمُونَ بِلُغَتِهِمْ الأُولَى.",
+   "ar": "Many learn a second language for work, then discover they dream in their first. (لِـ + noun = for the purpose of; يحلم بـ = dream in)",
+   "bytes": 64365
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "ar-b2-day10-s02",
+   "en": "اللُّغَةُ الأُمُّ لَيْسَتْ أَدَاةً فَقَطْ، بَلْ هِيَ الطَّرِيقَةُ الَّتِي رُتِّبَ بِهَا العَالَمُ فِي رَأْسِكَ.",
+   "ar": "The mother tongue is not only a tool; it is the way the world was arranged in your head. (التي + passive verb; بها = by which)",
+   "bytes": 55725
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "ar-b2-day10-s03",
+   "en": "مَنْ يَتَرْجِمُ كَلَامَهُ مِنْ لُغَةٍ إِلَى أُخْرَى يَخْسَرُ شَيْئًا صَغِيرًا فِي كُلِّ جُمْلَةٍ.",
+   "ar": "Whoever translates his speech from one language to another loses something small in every sentence. (من ... إلى = from ... to; كلّ جملة)",
+   "bytes": 54189
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "ar-b2-day10-s04",
+   "en": "فِي بَعْضِ الشَّرِكَاتِ تُصْبِحُ اللُّغَةُ الأَجْنَبِيَّةُ شَرْطًا لِلْعَمَلِ، وَهَذَا حَقٌّ وَخَطَأٌ فِي الوَقْتِ نَفْسِهِ.",
+   "ar": "In some companies the foreign language becomes a condition of employment, and this is both right and wrong at once. (تصبح + predicate; في الوقت نفسه = at the same time)",
+   "bytes": 63405
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "ar-b2-day10-s05",
+   "en": "لَوْ فَقَدَ الإِنْسَانُ لُغَتَهُ الأُمَّ، لَاحْتَاجَ إِلَى مَنْ يُعِيدُ لَهُ حِكَايَةَ عَائِلَتِهِ.",
+   "ar": "If a person lost his mother tongue, he would need someone to give him back his family's story. (لو + past, لَـ + past; من + verb)",
+   "bytes": 53229
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "ar-b2-day10-s06",
+   "en": "تَعَلُّمُ لُغَةٍ جَدِيدَةٍ يُعَلِّمُكَ أَنَّ لِلْأَشْيَاءِ أَسْمَاءً أُخْرَى، وَهَذَا فِي نَفْسِهِ تَعَلُّمٌ.",
+   "ar": "Learning a new language teaches you that things have other names, and that in itself is a lesson. (verbal noun as subject; لـ + noun = belongs to)",
+   "bytes": 65325
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "ar-b2-day10-s07",
+   "en": "الأَطْفَالُ الَّذِينَ يَتَحَدَّثُونَ لُغَتَيْنِ لَا يَتَشَتَّتُونَ، بَلْ يَتَعَلَّمُونَ أَنْ يَخْتَارُوا.",
+   "ar": "Children who speak two languages are not scattered; they learn to choose. (الذين relative; لا ... بل)",
+   "bytes": 53229
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "ar-b2-day10-s08",
+   "en": "إِذَا كَانَتِ اللُّغَةُ الأُمُّ ضَعِيفَةً، فَإِنَّ اللُّغَةَ الثَّانِيَةَ تَبْقَى سَطْحِيَّةً فِي الغَالِبِ.",
+   "ar": "If the mother tongue is weak, the second language stays shallow in most cases. (إذا + past = if; في الغالب = mostly)",
+   "bytes": 50349
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "ar-b2-day10-s09",
+   "en": "مِنَ العَدْلِ أَنْ تُقَدَّرَ اللُّغَةُ الأُمُّ فِي العَمَلِ كَمَا تُقَدَّرُ اللُّغَةُ الأَجْنَبِيَّةُ، لَا أَكْثَرُ وَلَا أَقَلُّ.",
+   "ar": "It is fair that the mother tongue be valued at work as the foreign language is valued, no more and no less. (من العدل أنْ; كما = just as; passive تُقدَّر)",
+   "bytes": 70509
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "ar-b2-day10-s10",
+   "en": "اللُّغَةُ تَحْمِلُ الهُوِيَّةَ، وَمَنْ يَتْرُكُ لُغَتَهُ لَا يَتْرُكُ كَلِمَاتٍ فَقَطْ.",
+   "ar": "Language carries identity, and whoever abandons his language abandons more than words. (تحمل = carries; لا ... فقط)",
+   "bytes": 48045
+  }
+ ]
+}
