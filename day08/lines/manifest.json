@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ar-b2-day08-s01",
+   "en": "اخْتَارَ كَثِيرُونَ العَمَلَ الحُرَّ بَعْدَ أَنْ رَأَوْا زُمَلَاءَهُمْ يَعْمَلُونَ سَنَوَاتٍ بِلَا زِيَادَةٍ.",
+   "ar": "Many chose self-employment after seeing colleagues work for years without a raise. (بعد أنْ + past = after; رأوا + imperfect = saw them working)",
+   "bytes": 53229
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ar-b2-day08-s02",
+   "en": "الحُرِّيَّةُ فِي العَمَلِ الحُرِّ حَقِيقِيَّةٌ، لَكِنَّ الأَمْنَ الَّذِي تَمْنَحُهُ الوَظِيفَةُ لَيْسَ خَيَالًا.",
+   "ar": "The freedom of self-employment is real, but the security a salaried job gives is not imaginary. (لكنّ contrasts; الذي relative)",
+   "bytes": 51309
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ar-b2-day08-s03",
+   "en": "مَنْ يَعْمَلُ لِنَفْسِهِ يَكْتَشِفُ سَرِيعًا أَنَّهُ يَعْمَلُ لِثَلَاثَةِ أَصْحَابٍ: الزَّبُونُ وَالمَحَاسِبُ وَنَفْسُهُ.",
+   "ar": "Whoever works for himself discovers quickly that he works for three masters: the client, the accountant and himself. (مَنْ + verb; the list is in apposition)",
+   "bytes": 72621
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ar-b2-day08-s04",
+   "en": "لَيْسَ المَهَمُّ أَنْ تَخْتَارَ بَيْنَ النَّمَطَيْنِ، وَإِنَّمَا أَنْ تَعْرِفَ مَا تَحْتَمِلُهُ مِنْ عَدَمِ الِاسْتِقْرَارِ.",
+   "ar": "The task is not to choose between the two models but to know how much instability you can bear. (المهمّ أنّ; ما + imperfect = what you bear)",
+   "bytes": 54381
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ar-b2-day08-s05",
+   "en": "إِنْ لَمْ تَكُنْ لَدَيْكَ مُدَّخَرَاتٌ لِسِتَّةِ أَشْهُرٍ، فَإِنَّ القَرَارَ سَيَكُونُ أَصْعَبَ مِمَّا تَظُنُّ.",
+   "ar": "If you have no savings for six months, the decision will be harder than you think. (إنْ لم + jussive; أصعب مما)",
+   "bytes": 51501
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ar-b2-day08-s06",
+   "en": "بَعْضُ النَّاسِ يَنْجَحُ فِي العَمَلِ الحُرِّ لِأَنَّهُ يَحْتَمِلُ الوَحْدَةَ، وَهَذَا مَا لَا يُقَالُ فِي الإِعْلَانَاتِ.",
+   "ar": "Some succeed in self-employment because they can bear solitude, and that is what the advertisements never say. (لأنّ + clause; ما لا يقال = what is not said)",
+   "bytes": 57645
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ar-b2-day08-s07",
+   "en": "كَانَ يُمْكِنُ أَنْ يَكُونَ هَذَا التَّحَوُّلُ أَسْهَلَ لَوْ كَانَتِ التَّأْمِينَاتُ الصِّحِّيَّةُ تَتْبَعُ الإِنْسَانَ لَا الوَظِيفَةَ.",
+   "ar": "This shift could have been easier had health insurance followed the person rather than the job. (كان يمكن + لو; تتبع = follows)",
+   "bytes": 69165
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ar-b2-day08-s08",
+   "en": "الوَظِيفَةُ تُعَلِّمُكَ العَمَلَ مَعَ الآخَرِينَ، وَالعَمَلُ الحُرُّ يُعَلِّمُكَ العَمَلَ مَعَ نَفْسِكَ.",
+   "ar": "A job teaches you to work with others; self-employment teaches you to work with yourself. (two parallel clauses with Form II verbs)",
+   "bytes": 66285
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ar-b2-day08-s09",
+   "en": "أَكْثَرُ مَا يُتْعِبُ المُسْتَقِلَّ لَيْسَ العَمَلُ، بَلْ البَحْثُ الدَّائِمُ عَنِ العَمَلِ.",
+   "ar": "What tires the freelancer most is not the work but the constant search for work. (أكثر ما = the thing that most; ليس ... بل)",
+   "bytes": 51309
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ar-b2-day08-s10",
+   "en": "الخُلَاصَةُ أَنَّ السُّؤَالَ لَيْسَ أَيُّهُمَا أَفْضَلُ، بَلْ أَيُّهُمَا أَصْدَقُ مَعَ طَبِيعَتِكَ.",
+   "ar": "The conclusion is that the question is not which is better but which is truer to your nature. (أيّهما = which of the two; أصدق مع = truer to)",
+   "bytes": 54189
+  }
+ ]
+}

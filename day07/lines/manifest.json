@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "ar-b2-day07-s01",
+   "en": "المَدِينَةُ القَدِيمَةُ بُنِيَتْ عَلَى قَدَمِ الإِنْسَانِ، وَالمَدِينَةُ الحَدِيثَةُ بُنِيَتْ عَلَى قَدَمِ السَّيَّارَةِ.",
+   "ar": "The old city was built for the human foot; the modern city was built for the car. (على قدم = on the foot of; passive بُنيت)",
+   "bytes": 60141
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "ar-b2-day07-s02",
+   "en": "كُلَّمَا اتَّسَعَتِ المَدِينَةُ، زَادَتِ المَسَافَةُ بَيْنَ البَيْتِ وَالعَمَلِ، وَقَلَّ الوَقْتُ لِلْحَيَاةِ.",
+   "ar": "The wider the city grows, the longer the distance between home and work, and the less time there is for living. (كلّما pairs the two clauses)",
+   "bytes": 53421
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "ar-b2-day07-s03",
+   "en": "الأَسْوَاقُ القَدِيمَةُ كَانَتْ مَكَانًا لِلْكَلَامِ، وَالأَسْوَاقُ الجَدِيدَةُ أَمَاكِنُ لِلشِّرَاءِ فَقَطْ.",
+   "ar": "The old markets were places for talk; the new ones are places for buying only. (كان + predicate; فقط restricts)",
+   "bytes": 55341
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "ar-b2-day07-s04",
+   "en": "لَيْسَ المَطْلُوبُ أَنْ نُوقِفَ البِنَاءَ، وَإِنَّمَا أَنْ نَبْنِيَ مَا يَصْلُحُ لِلْعَيْشِ لَا لِلْعَرْضِ.",
+   "ar": "What is required is not that we stop building, but that we build what suits living, not display. (المطلوب أنّ; وإنّما)",
+   "bytes": 59565
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "ar-b2-day07-s05",
+   "en": "مَنْ يَسْكُنُ فِي مَدِينَةٍ لَا يَعْرِفُ جِيرَانَهُ يَخْسَرُ نِصْفَ مَعْنَى السَّكَنِ.",
+   "ar": "Whoever lives in a city without knowing his neighbours loses half the meaning of home. (مَنْ + imperfect = whoever; لا يعرف as a description)",
+   "bytes": 49389
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "ar-b2-day07-s06",
+   "en": "لَوْ صُمِّمَتِ الأَحْيَاءُ لِلْمَشْيِ، لَتَغَيَّرَتْ صِحَّةُ سُكَّانِهَا فِي عَشْرِ سَنَوَاتٍ.",
+   "ar": "Had the neighbourhoods been designed for walking, the health of their residents would have changed in ten years. (لو + passive past; لَـ + past)",
+   "bytes": 42669
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "ar-b2-day07-s07",
+   "en": "بَعْضُ الحُكُومَاتِ تَهْدِمُ المَبَانِيَ القَدِيمَةَ لِتَبْنِيَ أَبْرَاجًا، ثُمَّ تَكْتَشِفُ أَنَّهَا هَدَمَتْ ذَاكِرَةَ النَّاسِ.",
+   "ar": "Some governments demolish old buildings to put up towers, then discover they have demolished people's memory. (لِـ + verb = in order to; ثمّ = then)",
+   "bytes": 65901
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "ar-b2-day07-s08",
+   "en": "الحَدِيقَةُ الَّتِي فِي وَسَطِ المَدِينَةِ لَيْسَتْ زِينَةً، بَلْ رِئَةً يَتَنَفَّسُ بِهَا مَنْ لَا يَمْلِكُ حَدِيقَةً.",
+   "ar": "The park in the middle of the city is not decoration but a lung through which those who own no garden breathe. (التي relative; يتنفس بها = breathes through it)",
+   "bytes": 56301
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "ar-b2-day07-s09",
+   "en": "أَمَّا النَّقْلُ العَامُّ، فَهُوَ المِيزَانُ الحَقِيقِيُّ لِعَدْلِ المَدِينَةِ.",
+   "ar": "As for public transport, it is the true measure of a city's fairness. (أمّا ... فهو introduces and then resumes the topic)",
+   "bytes": 38061
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "ar-b2-day07-s10",
+   "en": "المَدِينَةُ الجَيِّدَةُ تَجْعَلُ الإِنْسَانَ يَشْعُرُ أَنَّهُ مِنْهَا، لَا أَنَّهُ ضَيْفٌ فِيهَا.",
+   "ar": "A good city makes a person feel he belongs to it, not that he is a guest in it. (أنّ + clause as object of يشعر; منها = of it)",
+   "bytes": 49005
+  }
+ ]
+}
