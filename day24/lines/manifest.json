@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 24,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "ar-b2-day24-s01",
+   "en": "النَّقْدُ لَيْسَ هُجُومًا، وَإِنَّمَا بَحْثٌ عَنْ نُقْطَةٍ يُمْكِنُ أَنْ يَقِفَ عَلَيْهَا الِاثْنَانِ.",
+   "ar": "Criticism is not attack but a search for a point both sides can stand on. (ليس ... وإنّما; يمكن أنْ + verb)",
+   "bytes": 47469
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "ar-b2-day24-s02",
+   "en": "مَنْ يَنْقُدُ الفِكْرَةَ لَا الشَّخْصَ يَحْتَاجُ إِلَى جُرْأَةٍ أَكْبَرَ، لِأَنَّ النَّاسَ يَخْلِطُونَ بَيْنَ الِاثْنَيْنِ.",
+   "ar": "Whoever criticises the idea and not the person needs more courage, because people confuse the two. (خلط بين = confuse; الاثنين = the two)",
+   "bytes": 63405
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "ar-b2-day24-s03",
+   "en": "كَثِيرٌ مِنَ الجُمَلِ الَّتِي نَقُولُهَا كُلَّ يَوْمٍ لَا تَحْتَمِلُ سُؤَالًا وَاحِدًا: مَا الدَّلِيلُ؟",
+   "ar": "Many of the sentences we say every day cannot bear one question: what is the evidence? (التي relative; ما الدليل = what is the proof)",
+   "bytes": 65901
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "ar-b2-day24-s04",
+   "en": "الحُجَّةُ القَوِيَّةُ تَبْقَى قَوِيَّةً حَتَّى إِذَا قَالَهَا مَنْ لَا نُحِبُّهُ.",
+   "ar": "A strong argument stays strong even when said by someone we do not like. (حتى إذا = even when; من لا نحبه = someone we do not like)",
+   "bytes": 43245
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "ar-b2-day24-s05",
+   "en": "لَوْ سَأَلَ النَّاسُ عَنْ مَصْدَرِ كُلِّ رَقَمٍ يَسْمَعُونَهُ، لَاخْتَفَى نِصْفُ مَا يُقَالُ فِي الاجْتِمَاعَاتِ.",
+   "ar": "If people asked for the source of every number they hear, half of what is said in meetings would vanish. (لو + past, لَـ + past; passive يُقال)",
+   "bytes": 53805
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "ar-b2-day24-s06",
+   "en": "الِاسْتِثْنَاءُ يُثْبِتُ القَاعِدَةَ فِي كَلَامِ النَّاسِ، وَفِي المَنْطِقِ يَنْقُضُهَا.",
+   "ar": "In everyday speech an exception proves the rule; in logic it breaks it. (أثبت = to confirm; نقض = to break)",
+   "bytes": 46125
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "ar-b2-day24-s07",
+   "en": "مَنْ يَخْلِطُ بَيْنَ رَأْيِهِ وَحَقِيقَةِ الأَمْرِ يَغْضَبُ كُلَّمَا خَالَفَهُ أَحَدٌ.",
+   "ar": "Whoever confuses his opinion with the facts grows angry whenever someone disagrees. (كلّما = whenever; خالفه = disagreed with him)",
+   "bytes": 52461
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "ar-b2-day24-s08",
+   "en": "إِنْ كَانَتْ حُجَّتُكَ تَحْتَاجُ إِلَى تَكْرَارٍ لِتُقْنِعَ، فَهِيَ تَحْتَاجُ إِلَى دَلِيلٍ لَا إِلَى صَوْتٍ أَعْلَى.",
+   "ar": "If your argument needs repetition to convince, it needs evidence, not a louder voice. (إنْ + past; لِـ + verb of purpose)",
+   "bytes": 60141
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "ar-b2-day24-s09",
+   "en": "أَصْعَبُ مَا فِي التَّفْكِيرِ أَنْ تَسْأَلَ نَفْسَكَ: مَاذَا لَوْ كُنْتُ مُخْطِئًا؟",
+   "ar": "The hardest thing in thinking is to ask yourself: what if I am wrong? (أصعب ما = the hardest thing; لو + past)",
+   "bytes": 49965
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "ar-b2-day24-s10",
+   "en": "النَّقْدُ الَّذِي لَا يُقَدِّمُ بَدِيلًا لَيْسَ نَقْدًا، وَإِنَّمَا شَكْوَى بِلُغَةٍ مُنَظَّمَةٍ.",
+   "ar": "Criticism that offers no alternative is not criticism but a complaint in organised language. (الذي relative; ليس ... وإنّما)",
+   "bytes": 50925
+  }
+ ]
+}
