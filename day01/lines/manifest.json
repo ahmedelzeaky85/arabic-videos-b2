@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 1,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day01-line001.mp3",
+   "sentence_id": "ar-b2-day01-s01",
+   "en": "أَصْبَحَ التَّعْلِيمُ عَنْ بُعْدٍ خِيَارًا مُمْكِنًا لِمَلَايِينِ الطُّلَّابِ الَّذِينَ لَا يَسْتَطِيعُونَ الِانْتِقَالَ إِلَى مَدِينَةٍ أُخْرَى.",
+   "ar": "Distance learning has become a viable option for millions of students who cannot move to another city. (أصبح takes an accusative predicate; الذين introduces the relative clause)",
+   "bytes": 67821
+  },
+  {
+   "line": 2,
+   "file": "day01-line002.mp3",
+   "sentence_id": "ar-b2-day01-s02",
+   "en": "غَيَّرَتِ الجَائِحَةُ نَظْرَتَنَا إِلَى الفَصْلِ الدِّرَاسِيِّ، فَأَصْبَحَتِ الشَّاشَةُ نَافِذَةً إِلَى عَالَمٍ لَا يَحْتَاجُ إِلَى سَفَرٍ.",
+   "ar": "The pandemic changed our view of the classroom, so the screen became a window onto a world that needs no travel. (فَـ at the start of a verb means so or then)",
+   "bytes": 68205
+  },
+  {
+   "line": 3,
+   "file": "day01-line003.mp3",
+   "sentence_id": "ar-b2-day01-s03",
+   "en": "مِنْ أَهَمِّ مَزَايَا التَّعْلِيمِ عَنْ بُعْدٍ أَنَّهُ يَمْنَحُ الطَّالِبَ حُرِّيَّةَ اخْتِيَارِ وَقْتِ الدَّرْسِ.",
+   "ar": "One of the most important advantages of distance learning is that it gives the student the freedom to choose the time of the lesson. (مِنْ أهمِّ ... أنّ + noun clause)",
+   "bytes": 54381
+  },
+  {
+   "line": 4,
+   "file": "day01-line004.mp3",
+   "sentence_id": "ar-b2-day01-s04",
+   "en": "غَيْرَ أَنَّ هَذِهِ الحُرِّيَّةَ تَحْتَاجُ إِلَى انْتِظَامٍ، وَإِلَّا تَحَوَّلَتْ إِلَى تَسْوِيفٍ يُؤَجِّلُ كُلَّ شَيْءٍ.",
+   "ar": "However, this freedom needs discipline; otherwise it turns into procrastination that postpones everything. (غير أنّ means however; وإلّا means otherwise)",
+   "bytes": 65901
+  },
+  {
+   "line": 5,
+   "file": "day01-line005.mp3",
+   "sentence_id": "ar-b2-day01-s05",
+   "en": "يَشْتَكِي كَثِيرٌ مِنَ الطُّلَّابِ مِنْ ضَعْفِ التَّفَاعُلِ، لِأَنَّ الشَّاشَةَ تَحْجُبُ لُغَةَ الجَسَدِ الَّتِي تُوَضِّحُ المَعْنَى.",
+   "ar": "Many students complain of weak interaction, because the screen hides the body language that makes the meaning clear. (لأنّ + clause; التي refers back to لغة الجسد)",
+   "bytes": 63789
+  },
+  {
+   "line": 6,
+   "file": "day01-line006.mp3",
+   "sentence_id": "ar-b2-day01-s06",
+   "en": "كَمَا أَنَّ المُعَلِّمَ لَا يَسْتَطِيعُ أَنْ يَقْرَأَ وُجُوهَ طُلَّابِهِ، فَإِنَّهُ يَحْتَاجُ إِلَى أَسْئِلَةٍ أَكْثَرَ لِيَعْرِفَ مَا فَهِمُوهُ.",
+   "ar": "Just as the teacher cannot read his students' faces, he needs more questions to know what they understood. (كما أنّ ... فإنّ pairs the two halves; لِـ + verb gives purpose)",
+   "bytes": 64941
+  },
+  {
+   "line": 7,
+   "file": "day01-line007.mp3",
+   "sentence_id": "ar-b2-day01-s07",
+   "en": "لَا يُمْكِنُ أَنْ نَقُولَ إِنَّ التَّعْلِيمَ عَنْ بُعْدٍ أَفْضَلُ أَوْ أَسْوَأُ بِإِطْلَاقٍ، بَلْ إِنَّهُ نَوْعٌ مُخْتَلِفٌ لَهُ قَوَاعِدُهُ.",
+   "ar": "We cannot say that distance learning is better or worse without qualification; rather it is a different kind with rules of its own. (بإطلاق means absolutely; بل إنّ corrects the statement)",
+   "bytes": 71085
+  },
+  {
+   "line": 8,
+   "file": "day01-line008.mp3",
+   "sentence_id": "ar-b2-day01-s08",
+   "en": "إِنْ أَرَدْنَا نَجَاحَ هَذَا النَّمَطِ، فَعَلَيْنَا أَنْ نُعِدَّ المُعَلِّمَ لَهُ قَبْلَ أَنْ نُعِدَّ الطَّالِبَ.",
+   "ar": "If we want this model to succeed, we must prepare the teacher for it before we prepare the student. (إن + verb sets the condition; فعلينا expresses obligation)",
+   "bytes": 53421
+  },
+  {
+   "line": 9,
+   "file": "day01-line009.mp3",
+   "sentence_id": "ar-b2-day01-s09",
+   "en": "مَنْ يَظُنُّ أَنَّ التَّعْلِيمَ عَنْ بُعْدٍ أَسْهَلُ مِنْهُ فِي الفَصْلِ فَإِنَّهُ لَمْ يُجَرِّبْهُ بَعْدُ.",
+   "ar": "Whoever thinks distance learning is easier than the classroom has not tried it yet. (مَنْ + verb = whoever; لم + jussive negates the past)",
+   "bytes": 55725
+  },
+  {
+   "line": 10,
+   "file": "day01-line010.mp3",
+   "sentence_id": "ar-b2-day01-s10",
+   "en": "الخُلَاصَةُ أَنَّ الأَدَاةَ لَا تَصْنَعُ التَّعْلِيمَ وَحْدَهَا، وَإِنَّمَا يَصْنَعُهُ المُعَلِّمُ وَالطَّالِبُ مَعًا.",
+   "ar": "The conclusion is that the tool does not make the teaching on its own; the teacher and the student make it together. (الخلاصة أنّ + clause; وإنّما restricts the claim to what follows)",
+   "bytes": 59181
+  }
+ ]
+}

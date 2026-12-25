@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 3,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "ar-b2-day03-s01",
+   "en": "لَمْ يَكُنْ فِي المَاضِي إِلَّا قَنَاتَانِ تَنْقُلَانِ الخَبَرَ، وَاليَوْمَ تُنْقَلُ الأَخْبَارُ مِنْ أَلْفِ جِهَةٍ فِي اللَّحْظَةِ نَفْسِهَا.",
+   "ar": "In the past there were only two channels carrying the news; today news comes from a thousand sources in the same instant. (لم يكن ... إلا restricts to only; تُنقل is passive)",
+   "bytes": 68781
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "ar-b2-day03-s02",
+   "en": "الخَطَرُ لَيْسَ فِي كَثْرَةِ المَعْلُومَاتِ، بَلْ فِي عَدَمِ القُدْرَةِ عَلَى التَّمْيِيزِ بَيْنَ الصَّحِيحِ وَالمُزَيَّفِ.",
+   "ar": "The danger is not in the abundance of information but in the inability to tell the true from the fabricated. (ليس في ... بل في; عدم + verbal noun = lack of)",
+   "bytes": 61101
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "ar-b2-day03-s03",
+   "en": "كَثِيرٌ مِنَ النَّاسِ يُصَدِّقُ خَبَرًا لِأَنَّهُ يُوَافِقُ رَأْيَهُ، لَا لِأَنَّهُ تَحَقَّقَ مِنْ مَصْدَرِهِ.",
+   "ar": "Many people believe a piece of news because it agrees with their opinion, not because they checked its source. (two لأنّ clauses, the second negated by لا)",
+   "bytes": 63021
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "ar-b2-day03-s04",
+   "en": "إِذَا انْتَشَرَ الخَبَرُ الكَاذِبُ سَرِيعًا، فَإِنَّ التَّصْحِيحَ يَصِلُ بَعْدَ أَنْ يَكُونَ قَدْ فَعَلَ فِعْلَهُ.",
+   "ar": "If false news spreads quickly, the correction arrives after it has already done its work. (إذا + past = if; بعد أن يكون قد فعل = after it has)",
+   "bytes": 57645
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "ar-b2-day03-s05",
+   "en": "عَلَى القَارِئِ أَنْ يَسْأَلَ دَائِمًا: مَنْ يَرْبَحُ إِذَا صَدَّقْتُ هَذَا الكَلَامَ؟",
+   "ar": "The reader must always ask: who gains if I believe this? (على + genitive + أنْ expresses obligation)",
+   "bytes": 43245
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "ar-b2-day03-s06",
+   "en": "الصَّحَافَةُ الجَيِّدَةُ لَا تَكْسِبُ فِي سُرْعَةِ النَّشْرِ، وَإِنَّمَا فِي دِقَّةِ التَّحَقُّقِ.",
+   "ar": "Good journalism does not win on speed of publication but on accuracy of checking. (وإنّما moves the emphasis to what follows)",
+   "bytes": 48429
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "ar-b2-day03-s07",
+   "en": "كَانَ يُمْكِنُ تَجَنُّبُ أَكْثَرِ هَذِهِ الأَزَمَاتِ لَوْ أَنَّ القَنَوَاتَ رَاجَعَتْ مَصَادِرَهَا قَبْلَ النَّشْرِ.",
+   "ar": "Most of these crises could have been avoided had the channels checked their sources before publishing. (كان يمكن + لو أنّ = could have)",
+   "bytes": 52845
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "ar-b2-day03-s08",
+   "en": "الشَّبَابُ الَّذِي يَأْخُذُ خَبَرَهُ مِنَ الشَّاشَةِ وَحْدَهَا يَحْتَاجُ إِلَى مَنْ يُعَلِّمُهُ كَيْفَ يَقْرَأُ لَا كَيْفَ يُصَدِّقُ.",
+   "ar": "Young people who take their news from the screen alone need someone to teach them how to read, not how to believe. (من + verb = someone who; كيف + verb)",
+   "bytes": 64941
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "ar-b2-day03-s09",
+   "en": "وَاجِبُ الإِعْلَامِ أَنْ يَقُولَ مَا يَعْرِفُهُ، وَأَنْ يَعْتَرِفَ بِمَا لَا يَعْرِفُهُ، وَهَذَا أَصْعَبُ الوَاجِبَيْنِ.",
+   "ar": "The duty of the press is to say what it knows and to admit what it does not, and that is the harder of the two duties. (أنْ + verb after a verbal noun; الواجبين dual)",
+   "bytes": 59949
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "ar-b2-day03-s10",
+   "en": "لَا يُوجَدُ حَلٌّ سِحْرِيٌّ لِهَذِهِ المُشْكِلَةِ، وَإِنَّمَا تَعْلِيمٌ طَوِيلٌ يَبْدَأُ فِي المَدْرَسَةِ.",
+   "ar": "There is no magic solution to this problem, only a long education that begins at school. (لا يوجد = there is not; وإنّما narrows to the one answer)",
+   "bytes": 54189
+  }
+ ]
+}

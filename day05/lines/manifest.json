@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "ar-b2-day05-s01",
+   "en": "هَاجَرَ مِلْيُونَاتُ النَّاسِ طَلَبًا لِلْأَمْنِ أَوِ العَمَلِ، وَتَرَكُوا خَلْفَهُمْ بُيُوتًا لَا تُنْسَى.",
+   "ar": "Millions of people emigrated in search of safety or work, leaving behind houses that are not forgotten. (طلبًا لِـ = in search of; لا تُنسى passive)",
+   "bytes": 54189
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "ar-b2-day05-s02",
+   "en": "المُهَاجِرُ يَحْمِلُ لُغَتَيْنِ وَعَادَتَيْنِ، وَيَقِفُ كَثِيرًا فِي مُنْتَصَفِ الطَّرِيقِ بَيْنَ مَا كَانَ وَمَا صَارَ.",
+   "ar": "The emigrant carries two languages and two sets of habits, and often stands halfway between what he was and what he became. (ما كان وما صار as noun clauses)",
+   "bytes": 69741
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "ar-b2-day05-s03",
+   "en": "لَيْسَ سَهْلًا أَنْ تَشْرَحَ لِابْنِكَ لِمَاذَا غَادَرْتُمُ البَلَدَ، وَأَنْتَ نَفْسُكَ لَمْ تَسْتَوْعِبِ القَرَارَ بَعْدُ.",
+   "ar": "It is not easy to explain to your son why you left the country when you yourself have not yet absorbed the decision. (ليس سهلًا أنْ; وأنت نفسك = while you yourself)",
+   "bytes": 53229
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "ar-b2-day05-s04",
+   "en": "فِي بَعْضِ الأَحْيَانِ يَشْعُرُ المُهَاجِرُ أَنَّهُ غَرِيبٌ فِي البَلَدِ الجَدِيدِ وَغَرِيبٌ أَيْضًا فِي بَلَدِهِ عِنْدَمَا يَعُودُ.",
+   "ar": "At times the emigrant feels a stranger in the new country and a stranger in his own country too when he returns. (أنّ + clause as the object of يشعر)",
+   "bytes": 63789
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "ar-b2-day05-s05",
+   "en": "مَنْ يُرِيدُ أَنْ يُحَافِظَ عَلَى هُوِيَّتِهِ لَا يَحْتَاجُ أَنْ يُغْلِقَ بَابَهُ، وَإِنَّمَا أَنْ يَعْرِفَ مَا يُرِيدُ أَنْ يُعَلِّمَهُ لِأَوْلَادِهِ.",
+   "ar": "Whoever wants to keep his identity does not need to close his door; he needs to know what he wants to teach his children. (حافظ على = preserve; the second أنّ answers the first)",
+   "bytes": 73581
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "ar-b2-day05-s06",
+   "en": "الجِيلُ الثَّانِي يَتَحَدَّثُ لُغَةَ البَلَدِ الجَدِيدِ بِطَلَاقَةٍ، لَكِنَّهُ يَحْتَاجُ إِلَى مَنْ يَشْرَحُ لَهُ حِكَايَةَ العَائِلَةِ.",
+   "ar": "The second generation speaks the new country's language fluently, but needs someone to explain the family's story to it. (بطلاقة = fluently; من + verb = someone who)",
+   "bytes": 65901
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "ar-b2-day05-s07",
+   "en": "لَوْ فَقَدَ النَّاسُ ذَاكِرَتَهُمْ عِنْدَ الهِجْرَةِ، لَخَسِرُوا مَا يُعِينُهُمْ عَلَى فَهْمِ أَنْفُسِهِمْ.",
+   "ar": "If people lost their memory in emigration, they would lose what helps them understand themselves. (لو + past, لَـ + past)",
+   "bytes": 55341
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "ar-b2-day05-s08",
+   "en": "بَعْضُ الدُّوَلِ تُطَالِبُ المُهَاجِرَ أَنْ يَنْسَى مَاضِيَهُ، وَهَذَا طَلَبٌ لَا يُمْكِنُ تَنْفِيذُهُ.",
+   "ar": "Some states ask the emigrant to forget his past, and that is a demand that cannot be carried out. (تطالب + أنْ; لا يمكن + verbal noun)",
+   "bytes": 49965
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "ar-b2-day05-s09",
+   "en": "العَمَلُ الَّذِي يَقُومُ بِهِ المُهَاجِرُ فِي سَنَوَاتِهِ الأُولَى قَدْ لَا يُنَاسِبُ شَهَادَتَهُ، وَهَذَا يُؤْلِمُ كَثِيرِينَ.",
+   "ar": "The work an emigrant does in his first years may not match his degree, and this pains many. (قد لا + imperfect = may not; الذي relative)",
+   "bytes": 63789
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "ar-b2-day05-s10",
+   "en": "هُوِيَّةُ الإِنْسَانِ لَيْسَتْ جِدَارًا يَمْنَعُ الدُّخُولَ، بَلْ بَيْتٌ لَهُ أَبْوَابٌ كَثِيرَةٌ وَنَوَافِذُ مَفْتُوحَةٌ.",
+   "ar": "A person's identity is not a wall that blocks entry but a house with many doors and open windows. (ليس ... بل with two metaphors; له = having)",
+   "bytes": 63021
+  }
+ ]
+}

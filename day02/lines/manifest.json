@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "ar-b2-day02-s01",
+   "en": "ارْتَفَعَتْ أَسْعَارُ الغِذَاءِ فِي السَّنَةِ الأَخِيرَةِ بِشَكْلٍ لَمْ يَتَعَوَّدْ عَلَيْهِ النَّاسُ.",
+   "ar": "Food prices rose last year in a way that people were not used to. (بشكلٍ + relative clause describes the manner)",
+   "bytes": 48621
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "ar-b2-day02-s02",
+   "en": "التَّضَخُّمُ لَيْسَ مُجَرَّدَ أَرْقَامٍ، بَلْ هُوَ شُعُورٌ يَوْمِيٌّ بِأَنَّ مَا فِي يَدِكَ يَقِلُّ قِيمَةً.",
+   "ar": "Inflation is not just numbers; it is a daily feeling that what is in your hand is worth less. (ليس ... بل contrasts the two halves)",
+   "bytes": 59181
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "ar-b2-day02-s03",
+   "en": "تَقُولُ الحُكُومَةُ إِنَّ الأَسْبَابَ خَارِجِيَّةٌ، وَيَقُولُ التُّجَّارُ إِنَّهَا مَحَلِّيَّةٌ، وَكِلَاهُمَا يُخْفِي جُزْءًا مِنَ الحَقِيقَةِ.",
+   "ar": "The government says the causes are external, the traders say they are local, and both hide part of the truth. (إنّ after قالَ; كلاهما means both of them)",
+   "bytes": 72621
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "ar-b2-day02-s04",
+   "en": "كُلَّمَا ارْتَفَعَ سِعْرُ الوَقُودِ، ارْتَفَعَ سِعْرُ كُلِّ شَيْءٍ يُنْقَلُ عَلَى الطَّرِيقِ.",
+   "ar": "Whenever the price of fuel rises, the price of everything carried by road rises. (كلّما ... ارتفع pairs two verbs as a whenever-clause)",
+   "bytes": 46701
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "ar-b2-day02-s05",
+   "en": "الأُسَرُ الَّتِي كَانَتْ تَدَّخِرُ فِي الشَّهْرِ المَاضِي أَصْبَحَتْ تُنْفِقُ بِتَحَفُّظٍ شَدِيدٍ.",
+   "ar": "Families that were saving last month have begun to spend very cautiously. (كانت + imperfect gives the past habit; أصبحت marks the change)",
+   "bytes": 51501
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "ar-b2-day02-s06",
+   "en": "لَوْ كَانَتِ الرُّؤُوسُ تَعْلَمُ مَا يَفْعَلُهُ التَّضَخُّمُ بِمَدْخُولِهَا، لَاخْتَارَتْ حَلًّا آخَرَ.",
+   "ar": "Had the leaders known what inflation does to their income, they would have chosen another solution. (لو + past, لَـ + past = an unreal condition)",
+   "bytes": 46509
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "ar-b2-day02-s07",
+   "en": "مِنَ العَدْلِ أَنْ نَسْأَلَ: مَنْ يَدْفَعُ الثَّمَنَ الحَقِيقِيَّ لِهَذَا الِارْتِفَاعِ؟",
+   "ar": "It is fair to ask: who pays the real price for this rise? (من العدل أنْ + verb = it is fair to)",
+   "bytes": 44781
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "ar-b2-day02-s08",
+   "en": "بَعْضُ الشَّرِكَاتِ زَادَتِ الأَسْعَارَ أَكْثَرَ مِمَّا زَادَتْهُ التَّكَالِيفُ، وَاسْتَغَلَّتِ الخَوْفَ لِتَرْبَحَ.",
+   "ar": "Some companies raised prices by more than their costs rose, and used the fear to profit. (أكثر مما compares two increases)",
+   "bytes": 55725
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "ar-b2-day02-s09",
+   "en": "أَمَّا الدَّوْلَةُ، فَعَلَيْهَا أَنْ تَحْمِيَ الفِئَاتِ الأَضْعَفَ دُونَ أَنْ تُوقِفَ السُّوقَ.",
+   "ar": "As for the state, it must protect the weakest groups without stopping the market. (أمّا ... فعليها is the as-for construction)",
+   "bytes": 54381
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "ar-b2-day02-s10",
+   "en": "التَّضَخُّمُ يَنْتَهِي حِينَمَا يَثِقُ النَّاسُ فِي الغَدِ، وَالثِّقَةُ لَا تُشْتَرَى بِقَرَارٍ.",
+   "ar": "Inflation ends when people trust tomorrow, and trust is not bought by a decree. (حينما = when; the passive تُشترى)",
+   "bytes": 48429
+  }
+ ]
+}
