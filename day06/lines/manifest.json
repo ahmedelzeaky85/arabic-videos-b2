@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 6,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "ar-b2-day06-s01",
+   "en": "تَقَدَّمَ العِلْمُ فِي قَرْنٍ وَاحِدٍ أَكْثَرَ مِمَّا تَقَدَّمَ فِي قُرُونٍ كَثِيرَةٍ، وَتَقَدَّمَتْ مَعَهُ أَسْئِلَةٌ لَا تَجِدُ جَوَابًا سَهْلًا.",
+   "ar": "Science advanced in one century more than it had in many, and with it came questions that find no easy answer. (أكثر مما compares two advances; معه = with it)",
+   "bytes": 75501
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "ar-b2-day06-s02",
+   "en": "لَيْسَ كُلُّ مَا يُمْكِنُ عَمَلُهُ يَجِبُ أَنْ يُعْمَلَ، وَهَذِهِ القَاعِدَةُ أَقْدَمُ مِنْ أَيِّ مُخْتَبَرٍ.",
+   "ar": "Not everything that can be done should be done, and this rule is older than any laboratory. (ما + imperfect = what can be done; أقدم من = older than)",
+   "bytes": 56685
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "ar-b2-day06-s03",
+   "en": "عِنْدَمَا يَسْتَطِيعُ الطِّبُّ أَنْ يُطِيلَ عُمْرَ المَرِيضِ بِلَا أَنْ يُخَفِّفَ عَنْهُ، تَبْدَأُ الأَسْئِلَةُ الأَخْلَاقِيَّةُ.",
+   "ar": "When medicine can lengthen a patient's life without easing his pain, the ethical questions begin. (بلا أنْ + verb = without doing)",
+   "bytes": 61485
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "ar-b2-day06-s04",
+   "en": "العَالِمُ الَّذِي يَعْرِفُ نَتِيجَةَ عَمَلِهِ لَا يَسْتَطِيعُ أَنْ يَقُولَ إِنَّهُ لَمْ يَكُنْ يَعْلَمُ.",
+   "ar": "A scientist who knows the consequence of his work cannot say that he did not know. (لم يكن + imperfect = he was not knowing)",
+   "bytes": 49005
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "ar-b2-day06-s05",
+   "en": "مِنَ الخَطَأِ أَنْ نَتْرُكَ القَرَارَ لِلْعُلَمَاءِ وَحْدَهُمْ، كَمَا مِنَ الخَطَأِ أَنْ نَتْرُكَهُ لِغَيْرِهِمْ وَحْدَهُمْ.",
+   "ar": "It is a mistake to leave the decision to scientists alone, just as it is a mistake to leave it to anyone else alone. (من الخطأ أنْ; كما parallels the two halves)",
+   "bytes": 56109
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "ar-b2-day06-s06",
+   "en": "لَوْ كَانَ كُلُّ بَحْثٍ يُنْشَرُ قَبْلَ أَنْ يُرَاجَعَ، لَضَاعَتْ ثِقَةُ النَّاسِ فِي العِلْمِ فِي سَنَةٍ.",
+   "ar": "If every study were published before review, public trust in science would be lost within a year. (لو + passive imperfect, لَـ + past)",
+   "bytes": 48045
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "ar-b2-day06-s07",
+   "en": "المَالُ الَّذِي يَدْفَعُهُ النَّاسُ لِلْبَحْثِ العِلْمِيِّ يَعْنِي أَنَّ النَّتِيجَةَ لَيْسَتْ مِلْكَ العَالِمِ وَحْدَهُ.",
+   "ar": "The money the public pays for research means the result is not the scientist's alone. (الذي relative; ليس ملكَ = is not the property of)",
+   "bytes": 50925
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "ar-b2-day06-s08",
+   "en": "إِنْ أَرَادَتِ الجَامِعَةُ أَنْ تَحْمِيَ سُمْعَتَهَا، فَعَلَيْهَا أَنْ تَحْمِيَ الحَقِيقَةَ أَوَّلًا.",
+   "ar": "If a university wants to protect its reputation, it must protect the truth first. (إنْ + past = if; فعليها = it must)",
+   "bytes": 50349
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "ar-b2-day06-s09",
+   "en": "كَثِيرٌ مِنَ الأَخْطَاءِ لَمْ تَكُنْ نَتِيجَةَ سُوءِ نِيَّةٍ، بَلْ نَتِيجَةَ سُرْعَةٍ فِي النَّشْرِ.",
+   "ar": "Many errors were not the result of bad intent but of speed in publishing. (لم تكن + predicate; بل corrects)",
+   "bytes": 47469
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "ar-b2-day06-s10",
+   "en": "حِينَمَا يَتَعَارَضُ الرِّبْحُ مَعَ الحَقِيقَةِ، يَحْتَاجُ الإِنْسَانُ إِلَى مَبْدَأٍ لَا إِلَى لَجْنَةٍ.",
+   "ar": "When profit conflicts with the truth, a person needs a principle, not a committee. (تعارض مع = conflict with; لا هنا replaces a repeated noun)",
+   "bytes": 56301
+  }
+ ]
+}
