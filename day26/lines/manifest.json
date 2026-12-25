@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "ar-b2-day26-s01",
+   "en": "الفَشَلُ يُعَلِّمُ أَكْثَرَ مِنَ النَّجَاحِ، لَكِنَّهُ يُعَلِّمُ فَقَطْ مَنْ يَجْلِسُ لِيَفْهَمَ مَا حَدَثَ.",
+   "ar": "Failure teaches more than success, but it teaches only the one who sits down to understand what happened. (أكثر من; ما حدث = what happened)",
+   "bytes": 57069
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "ar-b2-day26-s02",
+   "en": "مَنْ يَلُومُ الظُّرُوفَ فِي كُلِّ مَرَّةٍ لَا يَتَعَلَّمُ شَيْئًا، لِأَنَّ الظُّرُوفَ لَا تَتَغَيَّرُ إِذَا لَمْ يَتَغَيَّرْ هُوَ.",
+   "ar": "Whoever blames circumstances every time learns nothing, because circumstances do not change if he does not. (لوم = to blame; إذا لم + jussive)",
+   "bytes": 82221
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "ar-b2-day26-s03",
+   "en": "الخَطَأُ الصَّغِيرُ الَّذِي يُكْتَشَفُ مُبَكِّرًا أَرْخَصُ مِنَ الخَطَأِ الكَبِيرِ الَّذِي يُكْتَشَفُ بَعْدَ سَنَةٍ.",
+   "ar": "A small mistake discovered early is cheaper than a big one discovered a year later. (passive يُكتشف twice; أرخص من)",
+   "bytes": 54765
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "ar-b2-day26-s04",
+   "en": "لَوْ لَمْ يَخْسَرِ النَّاسُ شَيْئًا، لَمَا عَرَفُوا قِيمَةَ مَا فِي أَيْدِيهِمْ.",
+   "ar": "If people never lost anything, they would not know the value of what they hold. (لو لم + jussive, لما)",
+   "bytes": 39981
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "ar-b2-day26-s05",
+   "en": "المُؤَسَّسَةُ الَّتِي تُعَاقِبُ مَنْ يَقُولُ إِنَّهُ أَخْطَأَ تَبْنِي نِظَامًا يَكْذِبُ فِيهِ الجَمِيعُ.",
+   "ar": "An institution that punishes whoever says he was wrong builds a system in which everyone lies. (التي relative; يكذب فيه = in which one lies)",
+   "bytes": 53805
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "ar-b2-day26-s06",
+   "en": "الفَشَلُ لَيْسَ نِهَايَةً، وَإِنَّمَا مَعْلُومَةٌ لَمْ نَكُنْ نَمْلِكُهَا قَبْلَ ذَلِكَ.",
+   "ar": "Failure is not an end but a piece of information we did not have before. (ليس ... وإنّما; لم نكن نملك)",
+   "bytes": 52845
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "ar-b2-day26-s07",
+   "en": "مَنْ يَتَجَنَّبُ كُلَّ خَطَأٍ يَتَجَنَّبُ مَعَهُ كُلَّ مُحَاوَلَةٍ جَدِيدَةٍ.",
+   "ar": "Whoever avoids every mistake avoids with it every new attempt. (تجنّب = avoid; معه = with it)",
+   "bytes": 46125
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "ar-b2-day26-s08",
+   "en": "إِنْ أَرَدْنَا أَنْ نَتَعَلَّمَ مِنْ فَشَلِنَا، فَعَلَيْنَا أَنْ نَكْتُبَ مَا حَدَثَ بِلَا تَجْمِيلٍ.",
+   "ar": "If we want to learn from our failure, we must write what happened without decoration. (إنْ + past; بلا + verbal noun)",
+   "bytes": 50541
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "ar-b2-day26-s09",
+   "en": "النَّاسُ يَتَذَكَّرُونَ فَشَلَكَ أَقَلَّ مِمَّا تَظُنُّ، وَأَنْتَ تَتَذَكَّرُهُ أَكْثَرَ مِمَّا يَنْبَغِي.",
+   "ar": "People remember your failure less than you think, and you remember it more than you should. (أقلّ/أكثر مما; ينبغي = ought)",
+   "bytes": 53229
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "ar-b2-day26-s10",
+   "en": "الخِبْرَةُ لَيْسَتْ عَدَدَ السَّنَوَاتِ، وَإِنَّمَا عَدَدُ الأَخْطَاءِ الَّتِي فَهِمْتَهَا.",
+   "ar": "Experience is not the number of years but the number of mistakes you understood. (ليست ... وإنّما; التي relative)",
+   "bytes": 51885
+  }
+ ]
+}

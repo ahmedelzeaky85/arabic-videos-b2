@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "ar-b2-day28-s01",
+   "en": "الأَصْدِقَاءُ يَقِلُّونَ مَعَ السِّنِّ لَا لِأَنَّ النَّاسَ يَسُوءُونَ، بَلْ لِأَنَّ الوَقْتَ يَضِيقُ وَالِاخْتِيَارُ يَصِيرُ أَدَقَّ.",
+   "ar": "Friends grow fewer with age not because people worsen but because time narrows and choosing becomes sharper. (قلّ = to decrease; يصير = becomes)",
+   "bytes": 78381
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "ar-b2-day28-s02",
+   "en": "صَدِيقٌ قَدِيمٌ يَعْرِفُكَ قَبْلَ أَنْ تَصِيرَ مَا أَنْتَ عَلَيْهِ، وَهَذَا مَا لَا يَسْتَطِيعُهُ صَدِيقٌ جَدِيدٌ.",
+   "ar": "An old friend knew you before you became what you are, and that is what a new friend cannot do. (قبل أنْ + verb; ما أنت عليه)",
+   "bytes": 60141
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "ar-b2-day28-s03",
+   "en": "الصَّدَاقَةُ لَا تُقَاسُ بِعَدَدِ اللِّقَاءَاتِ، وَإِنَّمَا بِمَا يَبْقَى مِنْهَا بَعْدَ سَنَوَاتٍ بِلَا لِقَاءٍ.",
+   "ar": "Friendship is not measured by the number of meetings but by what remains of it after years without meeting. (passive تُقاس; ما يبقى = what remains)",
+   "bytes": 58029
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "ar-b2-day28-s04",
+   "en": "مَنْ يَحْتَاجُ إِلَى صَدِيقٍ فَقَطْ عِنْدَ الحَاجَةِ لَيْسَ لَهُ صَدِيقٌ، وَإِنَّمَا لَهُ مَنْ يَحْتَاجُهُ.",
+   "ar": "Whoever needs a friend only in need has no friend but someone he needs. (ليس له ... وإنّما له)",
+   "bytes": 57645
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "ar-b2-day28-s05",
+   "en": "لَوْ لَمْ يَكُنْ لِلْإِنْسَانِ إِلَّا صَدِيقٌ وَاحِدٌ يَقُولُ لَهُ الحَقِيقَةَ، لَكَفَاهُ.",
+   "ar": "If a person had only one friend who tells him the truth, that would be enough. (لو لم يكن ... إلا = if there were only; كفاه = would suffice)",
+   "bytes": 45741
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "ar-b2-day28-s06",
+   "en": "كَثِيرٌ مِنَ الصَّدَاقَاتِ تَنْتَهِي بِلَا خِلَافٍ، وَإِنَّمَا بِلَا كَلَامٍ.",
+   "ar": "Many friendships end without a quarrel, but with no talking. (بلا + genitive; وإنّما contrasts the two)",
+   "bytes": 44205
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "ar-b2-day28-s07",
+   "en": "إِنْ كَانَ الصَّدِيقُ يَخَافُ أَنْ يُزْعِجَكَ، فَإِنَّهُ سَيَخْتَفِي عِنْدَمَا تَحْتَاجُهُ أَكْثَرَ.",
+   "ar": "If a friend is afraid of disturbing you, he will disappear when you need him most. (أنْ + verb after يخاف; أكثر = most)",
+   "bytes": 49389
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "ar-b2-day28-s08",
+   "en": "العُمْرُ يُعَلِّمُ الإِنْسَانَ أَنْ يَخْتَارَ قَلِيلًا وَيَحْفَظَ كَثِيرًا.",
+   "ar": "Age teaches a person to choose few and keep many. (جعل-like structure with أنْ + two verbs)",
+   "bytes": 45165
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "ar-b2-day28-s09",
+   "en": "الصَّدِيقُ لَيْسَ مَنْ يُوَافِقُكَ دَائِمًا، وَإِنَّمَا مَنْ يَبْقَى مَعَكَ حِينَ لَا تُوَافِقُهُ.",
+   "ar": "A friend is not the one who always agrees with you but the one who stays when you do not agree with him. (ليس ... وإنّما; حين لا)",
+   "bytes": 54381
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "ar-b2-day28-s10",
+   "en": "مَنْ لَا يَحْفَظُ أَصْدِقَاءَهُ القُدَامَى لَا يَحْفَظُ لَهُ جَدِيدًا، لِأَنَّ النَّاسَ يَرَوْنَ كَيْفَ تُعَامِلُ مَنْ كَانَ.",
+   "ar": "Whoever does not keep his old friends will have no new ones kept for him, because people see how you treat those who were. (القدامى = the old ones; من كان = those who were)",
+   "bytes": 65709
+  }
+ ]
+}

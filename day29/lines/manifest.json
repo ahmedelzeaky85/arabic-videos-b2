@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "ar-b2-day29-s01",
+   "en": "قَالَ الأَوَّلُ: أَرَى أَنَّ العَمَلَ عَنْ بُعْدٍ مَنَحَنَا وَقْتًا كَانَ يَذْهَبُ فِي الطَّرِيقِ، وَهَذَا رِبْحٌ لَا يُنْكَرُ.",
+   "ar": "The first said: I think remote work gave us time that used to go on the road, and that is a gain not to be denied. (قال + clause; منحنا = gave us)",
+   "bytes": 64941
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "ar-b2-day29-s02",
+   "en": "قَالَ الثَّانِي: الرِّبْحُ حَقِيقِيٌّ، لَكِنَّ مَا نَخْسَرُهُ أَنَّنَا لَا نَعْرِفُ زَمِيلَنَا إِلَّا مِنْ خِلَالِ شَاشَةٍ.",
+   "ar": "The second said: the gain is real, but what we lose is that we know our colleague only through a screen. (لكنّ; ما نخسره = what we lose)",
+   "bytes": 64365
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "ar-b2-day29-s03",
+   "en": "قَالَ الأَوَّلُ: وَهَلْ كَانَتِ المَعْرِفَةُ فِي المَكْتَبِ أَعْمَقَ؟ كَثِيرُونَ لَمْ يَتَحَدَّثُوا مَعَ جَارِهِمْ فِي المَكْتَبِ سَنَوَاتٍ.",
+   "ar": "The first said: was knowing each other deeper in the office? Many never spoke to the person beside them for years. (هل question; أعمق = deeper)",
+   "bytes": 68589
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "ar-b2-day29-s04",
+   "en": "قَالَ الثَّانِي: هَذَا صَحِيحٌ، لَكِنَّ الاجْتِمَاعَ غَيْرَ الرَّسْمِيِّ فِي المَطْبَخِ كَانَ يَحُلُّ مُشْكِلَاتٍ لَمْ تُحَلَّ فِي الاجْتِمَاعَاتِ.",
+   "ar": "The second said: that is true, but the informal meeting in the kitchen solved problems that were not solved in meetings. (غير الرسمي = informal; passive تُحلّ)",
+   "bytes": 69741
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "ar-b2-day29-s05",
+   "en": "قَالَ الأَوَّلُ: إِذَنْ لَا نُعِيدُ النَّاسَ إِلَى المَكْتَبِ، بَلْ نَبْنِي مَا يَقُومُ مَقَامَ تِلْكَ اللَّحَظَاتِ.",
+   "ar": "The first said: then we do not send people back to the office; we build what takes the place of those moments. (إذن = then; يقوم مقام = takes the place of)",
+   "bytes": 55725
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "ar-b2-day29-s06",
+   "en": "قَالَ الثَّانِي: وَكَيْفَ تَبْنِي مَا يَقُومُ مَقَامَ الصُّدْفَةِ؟ أَصْعَبُ مَا فِي العَمَلِ عَنْ بُعْدٍ أَنَّهُ لَا يَحْتَمِلُ الصُّدْفَةَ.",
+   "ar": "The second said: and how do you build what replaces chance? The hardest thing about remote work is that it has no room for chance. (كيف + imperfect; لا يحتمل = does not allow)",
+   "bytes": 64749
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "ar-b2-day29-s07",
+   "en": "قَالَ الأَوَّلُ: أُوَافِقُكَ عَلَى أَنَّ الصُّدْفَةَ مُهِمَّةٌ، وَلَكِنَّ الوَقْتَ الَّذِي كَسَبْنَاهُ لَيْسَ صِفْرًا.",
+   "ar": "The first said: I agree with you that chance matters, but the time we gained is not zero. (أوافق على = agree with; ليس صفرًا)",
+   "bytes": 58029
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "ar-b2-day29-s08",
+   "en": "قَالَ الثَّانِي: لَا أَقُولُ إِنَّهُ صِفْرٌ، وَإِنَّمَا أَقُولُ إِنَّنَا نَدْفَعُ ثَمَنًا لَا نَرَاهُ فِي التَّقَارِيرِ.",
+   "ar": "The second said: I do not say it is zero; I say we pay a price we do not see in the reports. (لا أقول ... وإنّما أقول; لا نراه)",
+   "bytes": 60141
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "ar-b2-day29-s09",
+   "en": "قَالَ الأَوَّلُ: إِذَنْ نَتَّفِقُ عَلَى أَنَّ السُّؤَالَ لَيْسَ عَنْ بُعْدٍ أَوْ حُضُورٍ، بَلْ عَنْ أَيِّ نَوْعٍ مِنَ العَمَلِ يَحْتَاجُ أَيَّ نَوْعٍ مِنَ اللِّقَاءِ.",
+   "ar": "The first said: then we agree that the question is not remote or in person but which kind of work needs which kind of meeting. (اتفق على = agree on; أيّ ... أيّ = which ... which)",
+   "bytes": 78381
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "ar-b2-day29-s10",
+   "en": "قَالَ الثَّانِي: نَتَّفِقُ، وَأَزِيدُ: أَيُّ قَرَارٍ يُتَّخَذُ بِلَا قِيَاسٍ سَيُصْبِحُ ذَوْقًا شَخْصِيًّا بَعْدَ سَنَةٍ.",
+   "ar": "The second said: we agree, and I would add: any decision taken without measurement becomes personal taste within a year. (أزيد = I add; passive يُتَّخذ)",
+   "bytes": 75885
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 30,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "ar-b2-day30-s01",
+   "en": "قَالَ لِي جَدِّي مَرَّةً: الإِنْسَانُ لَا يُحَاسَبُ عَلَى مَا لَا يَعْرِفُ، وَلَكِنَّهُ يُحَاسَبُ عَلَى مَا يَعْرِفُهُ وَلَا يَعْمَلُ بِهِ.",
+   "ar": "My grandfather once said to me: a person is not held to account for what he does not know, but for what he knows and does not act on. (passive يُحاسَب; ما يعرفه ولا يعمل به)",
+   "bytes": 86829
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "ar-b2-day30-s02",
+   "en": "كُلُّ قَرَارٍ كَبِيرٍ فِي الحَيَاةِ يُتَّخَذُ بِمَعْلُومَاتٍ نَاقِصَةٍ، وَمَنْ يَنْتَظِرُ المَعْلُومَةَ الكَامِلَةَ لَا يَتَّخِذُ قَرَارًا أَبَدًا.",
+   "ar": "Every big decision in life is taken with incomplete information, and whoever waits for complete information never decides at all. (passive يُتَّخذ; أبدًا = never)",
+   "bytes": 79149
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "ar-b2-day30-s03",
+   "en": "سَأَلْتُهُ: وَكَيْفَ تَعْرِفُ أَنَّ القَرَارَ كَانَ صَحِيحًا؟ فَقَالَ: لَا تَعْرِفُ، بَلْ تَعِيشُ مَعَهُ وَتَعْمَلُ عَلَى أَنْ يَكُونَ صَحِيحًا.",
+   "ar": "I asked him: and how do you know the decision was right? He said: you do not know; you live with it and work to make it right. (سألته = I asked him; على أنْ يكون)",
+   "bytes": 83565
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "ar-b2-day30-s04",
+   "en": "أَصْعَبُ القَرَارَاتِ لَيْسَتْ تِلْكَ الَّتِي نَخْتَارُ فِيهَا بَيْنَ خَيْرٍ وَشَرٍّ، بَلْ تِلْكَ الَّتِي نَخْتَارُ فِيهَا بَيْنَ خَيْرَيْنِ.",
+   "ar": "The hardest decisions are not those where we choose between good and evil but those where we choose between two goods. (التي relative; خيرين dual)",
+   "bytes": 76269
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "ar-b2-day30-s05",
+   "en": "مَنْ يَتَّخِذُ قَرَارَهُ لِيُرْضِيَ أَبَاهُ يَعِيشُ حَيَاةَ أَبِيهِ، وَمَنْ يَتَّخِذُهُ لِيُغَاضِبَهُ يَعِيشُ حَيَاةً ضِدَّهُ، وَكِلَاهُمَا لَيْسَ حَيَاتَهُ.",
+   "ar": "Whoever decides to please his father lives his father's life, and whoever decides to anger him lives a life against him, and neither is his own. (لِـ + verb of purpose; كلاهما = both)",
+   "bytes": 84525
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "ar-b2-day30-s06",
+   "en": "لَا يُمْكِنُ أَنْ تُعِيدَ الزَّمَنَ، لَكِنْ يُمْكِنُ أَنْ تَعْرِفَ مَتَى تَوَقَّفْتَ عَنِ التَّعَلُّمِ.",
+   "ar": "You cannot bring time back, but you can know when you stopped learning. (لا يمكن أنْ; توقّف عن = stop)",
+   "bytes": 49389
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "ar-b2-day30-s07",
+   "en": "كُلُّ مَا بَنَيْتَهُ فِي عِشْرِينَ سَنَةً يُمْكِنُ أَنْ يَتَغَيَّرَ فِي سَنَةٍ، وَهَذَا لَا يُلْغِي العِشْرِينَ، بَلْ يُعْطِيهَا مَعْنًى.",
+   "ar": "Everything you built in twenty years can change in one, and that does not cancel the twenty but gives them meaning. (ما + past; لا يلغي ... بل)",
+   "bytes": 72621
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "ar-b2-day30-s08",
+   "en": "لَوْ عَادَ بِيَ الزَّمَنُ، لَاخْتَرْتُ أَنْ أَتَعَلَّمَ لُغَةً ثَانِيَةً مُبَكِّرًا، لَكِنِّي لَا أَنْدَمُ، لِأَنَّ النَّدَمَ لَا يُعَلِّمُ.",
+   "ar": "If time came back for me, I would choose to learn a second language earlier, but I do not regret, because regret teaches nothing. (لو + past, لَـ + past; عاد بي = came back for me)",
+   "bytes": 74541
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "ar-b2-day30-s09",
+   "en": "القَرَارُ الَّذِي لَا تَسْتَطِيعُ أَنْ تَشْرَحَهُ لِابْنِكَ بَعْدَ عِشْرِينَ سَنَةً لَيْسَ قَرَارَكَ، وَإِنَّمَا قَرَارُ أَحَدٍ آخَرَ.",
+   "ar": "A decision you cannot explain to your son twenty years later is not your decision but someone else's. (الذي relative; ليس ... وإنّما)",
+   "bytes": 71469
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "ar-b2-day30-s10",
+   "en": "فِي النِّهَايَةِ، لَا يُوجَدُ قَرَارٌ بِلَا ثَمَنٍ، وَالفَرْقُ بَيْنَ النَّاسِ هُوَ فِيمَا يَخْتَارُونَ أَنْ يَدْفَعُوهُ.",
+   "ar": "In the end there is no decision without a price, and the difference between people is in what they choose to pay. (لا يوجد = there is not; ما يختارون)",
+   "bytes": 62829
+  }
+ ]
+}

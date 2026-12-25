@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "ar-b2-day27-s01",
+   "en": "الجِسْمُ الَّذِي لَا يَتَحَرَّكُ يَشْتَكِي بِلُغَةٍ لَا نَفْهَمُهَا إِلَّا بَعْدَ سَنَوَاتٍ.",
+   "ar": "A body that does not move complains in a language we understand only after years. (الذي relative; لا نفهمها إلا = we understand only)",
+   "bytes": 49389
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "ar-b2-day27-s02",
+   "en": "لَيْسَ المَطْلُوبُ أَنْ تُصْبِحَ رِيَاضِيًّا، وَإِنَّمَا أَنْ تَتَحَرَّكَ كُلَّ يَوْمٍ قَلِيلًا.",
+   "ar": "What is required is not that you become an athlete but that you move a little every day. (المطلوب أنّ; صار + predicate)",
+   "bytes": 50541
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "ar-b2-day27-s03",
+   "en": "مَنْ يَبْدَأُ بِتَمْرِينٍ صَعْبٍ يَتَوَقَّفُ بَعْدَ أُسْبُوعٍ، وَمَنْ يَبْدَأُ بِقَلِيلٍ يَسْتَمِرُّ سَنَةً.",
+   "ar": "Whoever starts with a hard exercise stops after a week; whoever starts small continues for a year. (مَنْ + verb twice)",
+   "bytes": 59565
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "ar-b2-day27-s04",
+   "en": "الانْتِظَامُ أَهَمُّ مِنَ الشِّدَّةِ، وَهَذَا مَا يَعْرِفُهُ المُدَرِّبُونَ وَلَا يَبِيعُهُ الإِعْلَانُ.",
+   "ar": "Regularity matters more than intensity, which trainers know and advertising does not sell. (أهمّ من; ما يعرفه = what they know)",
+   "bytes": 58989
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "ar-b2-day27-s05",
+   "en": "لَوْ كَانَ التَّعَبُ دَلِيلًا عَلَى الفَائِدَةِ، لَكَانَ العَامِلُونَ فِي البِنَاءِ أَصَحَّ النَّاسِ.",
+   "ar": "If fatigue were proof of benefit, construction workers would be the healthiest people. (لو + past, لَـ + past)",
+   "bytes": 50349
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "ar-b2-day27-s06",
+   "en": "مَنْ يَقُولُ إِنَّهُ لَا يَجِدُ وَقْتًا لِلْحَرَكَةِ يَجِدُ وَقْتًا لِلْمَرَضِ فِيمَا بَعْدُ.",
+   "ar": "Whoever says he finds no time to move finds time for illness later. (فيما بعد = later; the parallel is deliberate)",
+   "bytes": 44205
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "ar-b2-day27-s07",
+   "en": "النَّوْمُ وَالحَرَكَةُ وَالطَّعَامُ ثَلَاثَةٌ لَا يَصْلُحُ وَاحِدٌ مِنْهَا بِلَا الآخَرَيْنِ.",
+   "ar": "Sleep, movement and food are three things none of which works without the other two. (لا يصلح ... بلا; الآخرين = the other two)",
+   "bytes": 53805
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "ar-b2-day27-s08",
+   "en": "إِنْ أَرَدْتَ أَنْ تَسْتَمِرَّ، فَاجْعَلِ التَّمْرِينَ سَهْلًا إِلَى حَدِّ أَنَّكَ لَا تَسْتَطِيعُ أَنْ تَقُولَ لَا.",
+   "ar": "If you want to keep going, make the exercise easy to the point that you cannot say no. (إنْ + past; إلى حدّ أنّ)",
+   "bytes": 59565
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "ar-b2-day27-s09",
+   "en": "الرِّيَاضَةُ لَيْسَتْ عِقَابًا لِلْجِسْمِ، وَإِنَّمَا شُكْرٌ لَهُ عَلَى مَا يَحْمِلُهُ عَنَّا.",
+   "ar": "Exercise is not a punishment for the body but thanks to it for what it carries for us. (ليست ... وإنّما; يحمله عنا)",
+   "bytes": 52845
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "ar-b2-day27-s10",
+   "en": "الفَرْقُ بَيْنَ مَنْ يَتَحَرَّكُ وَمَنْ لَا يَتَحَرَّكُ لَا يَظْهَرُ فِي شَهْرٍ، بَلْ فِي عَشْرِ سَنَوَاتٍ.",
+   "ar": "The difference between one who moves and one who does not shows not in a month but in ten years. (بين ... وبين; لا يظهر ... بل)",
+   "bytes": 57069
+  }
+ ]
+}
