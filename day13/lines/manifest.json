@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "ar-b2-day13-s01",
+   "en": "تَغَيَّرَ شَكْلُ الأُسْرَةِ فِي جِيلَيْنِ أَكْثَرَ مِمَّا تَغَيَّرَ فِي قُرُونٍ، وَتَغَيَّرَتْ مَعَهُ التَّوَقُّعَاتُ.",
+   "ar": "The shape of the family changed in two generations more than in centuries, and expectations changed with it. (أكثر مما; معه = with it)",
+   "bytes": 64365
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "ar-b2-day13-s02",
+   "en": "كَانَ الزَّوَاجُ فِي المَاضِي عَقْدًا بَيْنَ عَائِلَتَيْنِ، وَاليَوْمَ هُوَ قَرَارٌ بَيْنَ شَخْصَيْنِ يَحْتَاجُ إِلَى مَا هُوَ أَكْثَرُ مِنَ الحُبِّ.",
+   "ar": "Marriage was once a contract between two families; today it is a decision between two people that needs more than love. (كان + predicate; ما هو أكثر من = what is more than)",
+   "bytes": 81645
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "ar-b2-day13-s03",
+   "en": "مَنْ يَتَوَقَّعُ أَنْ يَكُونَ الشَّرِيكُ كَامِلًا سَيَعِيشُ فِي خَيْبَةٍ دَائِمَةٍ.",
+   "ar": "Whoever expects a partner to be perfect will live in permanent disappointment. (أنْ يكون + predicate; سيعيش)",
+   "bytes": 43245
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "ar-b2-day13-s04",
+   "en": "الحَدِيثُ الصَّغِيرُ كُلَّ يَوْمٍ يُبْنَى عَلَيْهِ أَكْثَرُ مِمَّا يُبْنَى عَلَى الحَدِيثِ الكَبِيرِ مَرَّةً فِي السَّنَةِ.",
+   "ar": "More is built on small daily talk than on the big conversation once a year. (يُبنى عليه = is built on it; أكثر مما)",
+   "bytes": 55149
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "ar-b2-day13-s05",
+   "en": "الأُسْرَةُ الَّتِي تَتَحَدَّثُ فِي الغُرْفَةِ نَفْسِهَا وَكُلُّ وَاحِدٍ يَنْظُرُ إِلَى شَاشَتِهِ تَحْتَاجُ إِلَى قَانُونٍ جَدِيدٍ.",
+   "ar": "A family in one room where each looks at his own screen needs a new set of rules. (التي relative; وكلّ واحد = while each one)",
+   "bytes": 71085
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "ar-b2-day13-s06",
+   "en": "لَوْ كَانَ كُلُّ زَوَاجٍ يَنْجَحُ، لَمَا تَعَلَّمَ النَّاسُ شَيْئًا مِنْ فَشَلِهِمْ.",
+   "ar": "If every marriage succeeded, people would learn nothing from their failures. (لو ... لما = if, then not)",
+   "bytes": 42669
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "ar-b2-day13-s07",
+   "en": "الطَّلَاقُ لَيْسَ نِهَايَةً فَقَطْ، بَلْ قَرَارٌ يَحْمِلُ تَكْلِيفَةً نَفْسِيَّةً وَمَالِيَّةً لِسَنَوَاتٍ.",
+   "ar": "Divorce is not only an ending but a decision that carries a psychological and financial cost for years. (ليس ... فقط بل)",
+   "bytes": 50925
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "ar-b2-day13-s08",
+   "en": "مِنَ العَدْلِ أَنْ يَتَقَاسَمَ الزَّوْجَانِ العَمَلَ فِي البَيْتِ كَمَا يَتَقَاسَمَانِ المَصْرُوفَ.",
+   "ar": "It is fair that the couple share the work at home as they share the expenses. (تقاسم = share; كما = just as)",
+   "bytes": 50925
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "ar-b2-day13-s09",
+   "en": "الأَطْفَالُ يَتَعَلَّمُونَ مِنْ كَيْفَ يَتَعَامَلُ وَالِدَاهُمْ عِنْدَ الخِلَافِ أَكْثَرَ مِمَّا يَتَعَلَّمُونَ مِنْ كَلَامِهِمَا.",
+   "ar": "Children learn more from how their parents act in a disagreement than from what they say. (من + كيف = from how; والداه dual)",
+   "bytes": 65325
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "ar-b2-day13-s10",
+   "en": "الأُسْرَةُ النَّاجِحَةُ لَيْسَتِ الَّتِي لَا خِلَافَ فِيهَا، وَإِنَّمَا الَّتِي تَعْرِفُ كَيْفَ تَحُلُّهُ.",
+   "ar": "A successful family is not the one with no disagreement but the one that knows how to resolve it. (التي relative twice; يحلّه = resolve it)",
+   "bytes": 57645
+  }
+ ]
+}

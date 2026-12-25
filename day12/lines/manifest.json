@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 12,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "ar-b2-day12-s01",
+   "en": "دَخَلَ الذَّكَاءُ الاصْطِنَاعِيُّ مَكَاتِبَ كَثِيرَةٍ قَبْلَ أَنْ تَكُونَ لَدَى النَّاسِ فِكْرَةٌ وَاضِحَةٌ عَنْهُ.",
+   "ar": "Artificial intelligence entered many offices before people had a clear idea of it. (قبل أنْ + verb; لدى = with/have)",
+   "bytes": 56301
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "ar-b2-day12-s02",
+   "en": "لَيْسَ السُّؤَالُ هَلْ سَيَأْخُذُ الآلَةُ وَظِيفَتِي، بَلْ أَيُّ جُزْءٍ مِنْهَا سَيَأْخُذُهُ وَمَاذَا سَأَفْعَلُ بِالوَقْتِ البَاقِي.",
+   "ar": "The question is not whether the machine will take my job but which part of it it will take, and what I will do with the time left. (هل introduces the indirect question; أيّ جزء = which part)",
+   "bytes": 70125
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "ar-b2-day12-s03",
+   "en": "الآلَةُ تُنْجِزُ المَهَمَّاتِ المُتَكَرِّرَةَ بِسُرْعَةٍ، وَتَخْطَأُ فِيمَا يَحْتَاجُ إِلَى حُكْمٍ لَا إِلَى حِسَابٍ.",
+   "ar": "The machine finishes repetitive tasks quickly and errs where judgement is needed rather than calculation. (فيما = in what; حكم لا حساب)",
+   "bytes": 63021
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "ar-b2-day12-s04",
+   "en": "كُلُّ مِهْنَةٍ تَعِيشُ عَلَى القَرَارِ فِي حَالَةِ عَدَمِ اليَقِينِ سَتَبْقَى بَشَرِيَّةً طَوِيلًا.",
+   "ar": "Any profession that lives on deciding under uncertainty will stay human for a long time. (في حالة = in a state of; عدم اليقين = uncertainty)",
+   "bytes": 52845
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "ar-b2-day12-s05",
+   "en": "مَنْ يَتَعَلَّمُ أَنْ يَسْأَلَ الآلَةَ سُؤَالًا جَيِّدًا يَحْصُلُ عَلَى نَتِيجَةٍ أَفْضَلَ مِمَّنْ يَسْأَلُ سُؤَالًا غَامِضًا.",
+   "ar": "Whoever learns to ask the machine a good question gets a better result than one who asks a vague one. (ممّن = than the one who)",
+   "bytes": 64941
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "ar-b2-day12-s06",
+   "en": "لَوْ كَانَ الذَّكَاءُ الاصْطِنَاعِيُّ يَعْرِفُ مَا لَا يَعْرِفُ، لَاخْتَلَفَ الحَدِيثُ كُلُّهُ.",
+   "ar": "If artificial intelligence knew what it does not know, the whole conversation would be different. (لو + past, لَـ + past; ما لا يعرف = what it does not know)",
+   "bytes": 43821
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "ar-b2-day12-s07",
+   "en": "الخَطَرُ لَيْسَ فِي أَنْ تُخْطِئَ الآلَةُ، بَلْ فِي أَنْ نُصَدِّقَهَا دُونَ مُرَاجَعَةٍ.",
+   "ar": "The danger is not that the machine errs but that we believe it without checking. (أنْ + verb as object of في)",
+   "bytes": 45549
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "ar-b2-day12-s08",
+   "en": "الشَّرِكَاتُ الَّتِي اسْتَبْدَلَتْ كُلَّ مُوَظَّفٍ بِآلَةٍ اكْتَشَفَتْ أَنَّهَا اسْتَبْدَلَتْ أَيْضًا مَعْرِفَتَهُ.",
+   "ar": "Companies that replaced every employee with a machine discovered they had also replaced his knowledge. (استبدل بـ = replace with; التي relative)",
+   "bytes": 52461
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "ar-b2-day12-s09",
+   "en": "إِنْ أَرَدْنَا أَنْ نَنْتَفِعَ بِهَذِهِ الأَدَوَاتِ، فَعَلَيْنَا أَنْ نُعَلِّمَ النَّاسَ كَيْفَ يَفْهَمُونَهَا لَا كَيْفَ يَخَافُونَهَا.",
+   "ar": "If we want to benefit from these tools, we must teach people how to understand them, not how to fear them. (إنْ + past; كيف + imperfect twice)",
+   "bytes": 63981
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "ar-b2-day12-s10",
+   "en": "التَّقْنِيَةُ لَا تُلْغِي العَمَلَ، وَإِنَّمَا تُغَيِّرُ مَا نَدْفَعُ لَهُ المَالَ.",
+   "ar": "Technology does not abolish work; it changes what we pay money for. (لا تلغي; وإنّما narrows the claim)",
+   "bytes": 39405
+  }
+ ]
+}
