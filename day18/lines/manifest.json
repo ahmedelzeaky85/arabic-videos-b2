@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 18,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "ar-b2-day18-s01",
+   "en": "الفَرِيقُ الجَيِّدُ لَا يَتَكَوَّنُ مِنْ أَفْضَلِ الأَشْخَاصِ، بَلْ مِنْ أَشْخَاصٍ يَعْرِفُونَ مَوَاقِعَ بَعْضِهِمْ.",
+   "ar": "A good team is not made of the best individuals but of people who know each other's places. (ليس ... بل; بعضهم = each other)",
+   "bytes": 55725
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "ar-b2-day18-s02",
+   "en": "كُلَّمَا زَادَ عَدَدُ أَعْضَاءِ الفَرِيقِ، زَادَ الوَقْتُ الَّذِي يَذْهَبُ فِي التَّنْسِيقِ لَا فِي العَمَلِ.",
+   "ar": "The more members a team has, the more time goes into coordination rather than work. (كلّما; الذي relative)",
+   "bytes": 50541
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "ar-b2-day18-s03",
+   "en": "مَنْ يَخَافُ أَنْ يَقُولَ رَأْيَهُ فِي الاجْتِمَاعِ يَقُولُهُ بَعْدَ الاجْتِمَاعِ فِي مَكَانٍ آخَرَ، وَهَذَا أَسْوَأُ.",
+   "ar": "Whoever is afraid to speak in the meeting says it afterwards elsewhere, and that is worse. (أنْ + verb after يخاف; يقولُه = says it)",
+   "bytes": 63981
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "ar-b2-day18-s04",
+   "en": "لَيْسَ المَطْلُوبُ أَنْ يَتَّفِقَ الجَمِيعُ، وَإِنَّمَا أَنْ يَفْهَمَ الجَمِيعُ مَا اخْتَلَفُوا فِيهِ.",
+   "ar": "What is required is not that everyone agree but that everyone understand what they disagree about. (المطلوب أنّ; ما اختلفوا فيه = what they differed on)",
+   "bytes": 54381
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "ar-b2-day18-s05",
+   "en": "القَائِدُ الَّذِي يَحْمِلُ كُلَّ شَيْءٍ بِنَفْسِهِ يَبْنِي فَرِيقًا لَا يَسْتَطِيعُ العَمَلَ بِلَا قَائِدٍ.",
+   "ar": "A leader who carries everything himself builds a team that cannot work without a leader. (الذي relative; بنفسه = by himself)",
+   "bytes": 60525
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "ar-b2-day18-s06",
+   "en": "لَوْ كَتَبَ الفَرِيقُ مَا اتَّفَقَ عَلَيْهِ فِي نِهَايَةِ كُلِّ اجْتِمَاعٍ، لَاخْتَلَفَتْ نَتِيجَةُ نِصْفِ الاجْتِمَاعَاتِ.",
+   "ar": "If the team wrote down what it agreed at the end of each meeting, half the meetings would turn out differently. (لو + past, لَـ + past)",
+   "bytes": 61869
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "ar-b2-day18-s07",
+   "en": "الثِّقَةُ لَا تُبْنَى بِالوَعُودِ، بَلْ بِمَوَاعِيدَ صَغِيرَةٍ تُنَفَّذُ فِي وَقْتِهَا.",
+   "ar": "Trust is not built by promises but by small appointments kept on time. (passive تُبنى وتُنفَّذ; في وقتها = on time)",
+   "bytes": 50349
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "ar-b2-day18-s08",
+   "en": "إِنْ لَمْ يَكُنْ فِي الفَرِيقِ مَنْ يَقُولُ الحَقِيقَةَ المُزْعِجَةَ، فَإِنَّ الفَرِيقَ يَسِيرُ إِلَى الحَائِطِ بِهُدُوءٍ.",
+   "ar": "If there is no one in the team to say the uncomfortable truth, the team walks into the wall quietly. (إنْ لم + jussive; من + verb)",
+   "bytes": 59181
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "ar-b2-day18-s09",
+   "en": "الخِلَافُ الَّذِي يَنْتَهِي بِقَرَارٍ أَفْضَلُ مِنْ وِفَاقٍ يَنْتَهِي بِصَمْتٍ.",
+   "ar": "A disagreement that ends in a decision is better than an agreement that ends in silence. (أفضل من; ينتهي بـ)",
+   "bytes": 44781
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "ar-b2-day18-s10",
+   "en": "الفَرِيقُ لَيْسَ عَائِلَةً، وَإِنَّمَا مَجْمُوعَةُ مَصَالِحَ يَجْتَمِعُ عَلَيْهَا النَّاسُ وَقْتًا.",
+   "ar": "A team is not a family but a set of interests people agree on for a time. (ليس ... وإنّما; يجتمع عليها = agreed upon)",
+   "bytes": 52461
+  }
+ ]
+}
