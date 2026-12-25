@@ -1,0 +1,88 @@
+{
+ "level": "b2",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "ar-b2-day21-s01",
+   "en": "تَغَيَّرَ طَعَامُ النَّاسِ فِي خَمْسِينَ سَنَةً أَكْثَرَ مِمَّا تَغَيَّرَ فِي خَمْسِمِائَةٍ، وَتَغَيَّرَتْ مَعَهُ أَجْسَادُهُمْ.",
+   "ar": "People's food changed in fifty years more than in five hundred, and their bodies changed with it. (أكثر مما; معه = with it)",
+   "bytes": 62445
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "ar-b2-day21-s02",
+   "en": "لَيْسَ المَطْلُوبُ أَنْ نَأْكُلَ أَقَلَّ، وَإِنَّمَا أَنْ نَعْرِفَ مِمَّا نَأْكُلُ.",
+   "ar": "What is required is not that we eat less but that we know what we are eating from. (ممّا = from what; أنْ + verb twice)",
+   "bytes": 44205
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "ar-b2-day21-s03",
+   "en": "الطَّعَامُ الرَّخِيصُ فِي السُّوقِ غَالٍ عَلَى المُجْتَمَعِ فِي المُسْتَشْفَى.",
+   "ar": "Cheap food in the market is expensive for society in the hospital. (غالٍ على = expensive for; the contrast is in the two places)",
+   "bytes": 37869
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "ar-b2-day21-s04",
+   "en": "مَنْ يَأْكُلُ بِسُرْعَةٍ لَا يَشْعُرُ أَنَّهُ شَبِعَ إِلَّا بَعْدَ أَنْ يَزِيدَ عَلَى حَاجَتِهِ.",
+   "ar": "Whoever eats quickly does not feel full until he has gone past what he needed. (لا ... إلا = only when; بعد أنْ + verb)",
+   "bytes": 46509
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "ar-b2-day21-s05",
+   "en": "الأُمُّ الَّتِي تَطْبُخُ فِي البَيْتِ تَمْنَحُ أَوْلَادَهَا مَا لَا تَمْنَحُهُ لَهُمْ أَيُّ عِبَارَةٍ عَلَى العُلْبَةِ.",
+   "ar": "A mother who cooks at home gives her children what no label on a tin can give them. (التي relative; ما لا تمنحه = what nothing gives)",
+   "bytes": 59949
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "ar-b2-day21-s06",
+   "en": "لَوْ كَتَبَ الإِنْسَانُ مَا أَكَلَهُ فِي أُسْبُوعٍ، لَتَغَيَّرَ نِصْفُ مَا يَأْكُلُهُ فِي الأُسْبُوعِ القَادِمِ.",
+   "ar": "If a person wrote down what he ate in a week, half of what he eats the next week would change. (لو + past, لَـ + past)",
+   "bytes": 55341
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "ar-b2-day21-s07",
+   "en": "السُّكَّرُ لَا يَقْتُلُ فِي يَوْمٍ، وَهَذَا هُوَ سَبَبُ خَطَرِهِ.",
+   "ar": "Sugar does not kill in a day, and that is the reason for its danger. (لا يقتل; سبب خطره = the reason for its danger)",
+   "bytes": 35565
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "ar-b2-day21-s08",
+   "en": "إِنْ أَرَدْنَا أَطْفَالًا أَصِحَّاءَ، فَعَلَيْنَا أَنْ نُغَيِّرَ مَا يُبَاعُ فِي مَقْصَفِ المَدْرَسَةِ قَبْلَ أَنْ نُحَاضِرَهُمْ.",
+   "ar": "If we want healthy children, we must change what is sold in the school canteen before lecturing them. (إنْ + past; ما يُباع = what is sold)",
+   "bytes": 64365
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "ar-b2-day21-s09",
+   "en": "الأَكْلُ مَعَ العَائِلَةِ لَيْسَ عَادَةً قَدِيمَةً، بَلْ وَقْتٌ يُبْنَى فِيهِ مَا لَا يُبْنَى فِي غَيْرِهِ.",
+   "ar": "Eating with the family is not an old custom but a time in which what is built elsewhere is not built. (ليس ... بل; passive يُبنى)",
+   "bytes": 58605
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "ar-b2-day21-s10",
+   "en": "الصِّحَّةُ لَيْسَتْ حِرْمَانًا، وَإِنَّمَا تَوَازُنٌ يَحْتَاجُ إِلَى مَعْرِفَةٍ وَإِلَى صَبْرٍ.",
+   "ar": "Health is not deprivation but balance, and balance needs knowledge and patience. (ليست ... وإنّما; يحتاج إلى twice)",
+   "bytes": 49005
+  }
+ ]
+}
